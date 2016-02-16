@@ -1,6 +1,6 @@
 ## Welcome to the beashelp wiki!
 
-###[[介绍|]]
+###[[介绍|Introduction]]
 
 ###[[安装说明]]
 
