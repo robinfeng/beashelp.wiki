@@ -37,6 +37,11 @@
 ### [[SBO 菜单窗口|SBO Menu Window]]
 
 ### [[SBO 菜单帮助|SBO Menu Help]]
+- [[服务支持|Serviceportal]]
+- [[文档|Documentation]]
+- [[帮助|Self-help]]
+- [[消息编号|Message numbers]]
+- [[术语表|Glossary]]
 
 ### [[原则|Concepts]]
 - [[产品成本分析|Post-calculation]]
