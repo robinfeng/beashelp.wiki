@@ -23,3 +23,7 @@ The documentation reflects the structure of the beas-menu "Standard".
 ### [[兼容性|Compatibility]]
 
 ### [[beas 用户界面|beas user interface]]
+
+
+---
+返回 [[主页|Home]]
