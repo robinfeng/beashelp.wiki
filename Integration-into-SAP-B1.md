@@ -8,4 +8,5 @@ beas is fully multilingual.
  
 Adaptation
 beas can be adapted easily. New windows, lists and reports which can be created using Crystal (R) or InfoMaker (R) and can be easily integrated. All major selection and list boxes can be set up without additional products or knowledge.
- 
+
+返回 [[主页|Home]]
