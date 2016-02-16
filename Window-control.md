@@ -24,14 +24,14 @@
 - 上半部分: 页签
 - 中间部分: 列表、数据显示或数据输入
 - 下半部分：按钮、搜索框
- 
-There are different types of windows
-browsers
-Lists where the user can define the sequence and width of particular information items.
-Edit
-Detailed data entry window with a fixed layout
-Structure
-Convenient structure view with fixed layout
+
+### 不同类型的窗口
+
+|类型|说明|
+|---|---|
+|浏览|Lists where the user can define the sequence and width of particular information items.|
+|编辑|Detailed data entry window with a fixed layout|
+|结构|Convenient structure view with fixed layout|
  
 Customer specific windows have an additional blue mark. kundenspezfenster Windows containing customized extensions have a red dot next to the beas icon.
 In some screen in the right bottom corner binoculars, spyglasses are shown, indicating that the list contains more entries than currently displayed. A filter has been applied.
