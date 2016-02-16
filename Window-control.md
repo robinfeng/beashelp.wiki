@@ -18,12 +18,12 @@
     + [[图像选择|Image selection]]
   + [[调试窗口|Debug window]]
  
-All beas-windows are marked with the beas logo at the bottom right cornerbeaslogo  
-Each window has a uniform basic layout:
+所有 beas 窗口的右下角都有一个 beas 的 ![Logo](http://portal.beascloud.com/docs/help/online_eng/beaslogo.jpg) 
+每个窗口都有一个统一基础布局:
  
-•	Top: Tab
-•	Center section: List, data display or data entry
-•	Bottom: Button, search field
+- 上半部分: 页签
+- 中间部分: 列表、数据显示或数据输入
+- 下半部分：按钮、搜索框
  
 There are different types of windows
 browsers
