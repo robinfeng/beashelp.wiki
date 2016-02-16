@@ -7,4 +7,9 @@ With beas you got a comprehensive solution for small and mid-sized manufacturing
 It provides not only fast and easy access to all business information but also the additional reports and documents that are required for decision making in all divisions of your company like sales and distribution, purchase, accounting, production etc.
  
 The documentation reflects the structure of the beas-menu "Standard".
- 
+
+---
+
+### [[单据结构|Documentation structure]]
+
+### [[集成 SAP B1|Integration into SAP B1]]
