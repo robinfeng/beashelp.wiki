@@ -1,6 +1,9 @@
 ## 生产
 ---
 
+- [[资源|Resources]]
+- [[生产工单常规|Work order]]
+
 This chapter describes the production module and all related functions. It is the largest and central module of beas.
  
 Important chapters
