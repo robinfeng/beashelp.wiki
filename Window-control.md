@@ -50,8 +50,8 @@ Most of the functions can also be accessed via right click menu.
 |![tool-dropdown](http://portal.beascloud.com/docs/help/online_eng/tool-dropdown.gif)|Opens a drop down list (window below the entry field) to select information. Selection is done using the cursor buttons or pressing the initial letter|
 |![tool-auswahl](http://portal.beascloud.com/docs/help/online_eng/tool-auswahl.gif)|Opens a selection window (separate window). This function is always available when the selection list is very large (e.g. for items)|
 |![tool-lupe](http://portal.beascloud.com/docs/help/online_eng/tool-lupe.gif)|Expanded view of the entry. For texts, e.g., view of a report, for pictures view with an appropriate viewer program, e.g. Acrobat&reg; Reader for PDF files|
-|![tool-kamera-ja](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-ja.gif)|An image can be stored here. If selected in this manner, this file is copied into a common folder and is available for viewing|
-|![tool-kamera-nein](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-nein.gif)|The selected image can be removed.|
+|![tool-kamera-ja](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-ja.gif)|保存一个图片. 若使用此方式, 则该文件被复制到一个普通文件夹并用于查看|
+|![tool-kamera-nein](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-nein.gif)|移除选中的图片|
 
 参考 [[表格设置|Form settings]]
 
