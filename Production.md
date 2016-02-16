@@ -3,6 +3,17 @@
 
 - [[资源|Resources]]
 - [[生产工单常规|Work order]]
+- [[项目管理|Project management]]
+- [[里程碑|Milestones]]
+- [[销售订单vs生产工单|Customer order for work order]]
+- [[生产成本分析|Post calculation (final costing)]]
+- [[内部投诉|Internal complaint]]
+- [[委外生产|External production]]
+- [[产能计划|Capacity Planning]]
+- [[质量控制|Quality control]]
+- [[备料|Allocation]]
+- [[变量生产|Variant production]]
+- [[生产数据采集|Factory Data Capture]]
 
 This chapter describes the production module and all related functions. It is the largest and central module of beas.
  
