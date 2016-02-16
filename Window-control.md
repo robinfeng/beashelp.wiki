@@ -18,7 +18,7 @@
     + [[图像选择|Image selection]]
   + [[调试窗口|Debug window]]
  
-所有 beas 窗口的右下角都有一个 beas 的 ![Logo](http://portal.beascloud.com/docs/help/online_eng/beaslogo.jpg) 
+所有 beas 窗口的右下角都有一个 beas 的 Logo ![BeasLogo](http://portal.beascloud.com/docs/help/online_eng/beaslogo.jpg) 
 每个窗口都有一个统一基础布局:
  
 - 上半部分: 页签
@@ -33,7 +33,7 @@
 |编辑|Detailed data entry window with a fixed layout|
 |结构|Convenient structure view with fixed layout|
  
-Customer specific windows have an additional blue mark. kundenspezfenster Windows containing customized extensions have a red dot next to the beas icon.
+客户自定义窗口有一个附加的蓝色标记 ![SpecLogo](http://portal.beascloud.com/docs/help/online_eng/kundenspezfenster.jpg). Windows containing customized extensions have a red dot next to the beas icon.
 In some screen in the right bottom corner binoculars, spyglasses are shown, indicating that the list contains more entries than currently displayed. A filter has been applied.
  
  
