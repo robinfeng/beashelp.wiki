@@ -43,8 +43,19 @@
 - [[前期计算|Precalculation]]
 
 ### [[采购|Purchase]]
+- [[采购收货|Goods receipt]]
+- [[供应商投诉|Supplier complaint]]
 
 ### [[库存|Inventory]]
+- [[物料报告|Item report]]
+- [[物料结构|Item structure]]
+- [[物料主数据|Item master]]
+- [[物料清单|Bill of materials]]
+- [[工艺|Routing]]
+- [[仓库管理|Warehouse management]]
+- [[库存交易|Inventory transactions]]
+- [[工具管理|Tool administration]]
+- [[物料管理|Item management]]
 
 ### [[生产|Production]]
 
