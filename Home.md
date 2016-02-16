@@ -12,33 +12,33 @@
 
 ###[[安装说明|Installation Instructions]]
 
-###[[管理]]
+###[[管理|Administration]]
 
-### [[财务]]
+### [[财务|Financials]]
 
-### [[销售]]
+### [[销售|Sales]]
 
-### [[采购]]
+### [[采购|Purchase]]
 
-### [[库存]]
+### [[库存|Inventory]]
 
-### [[生产]]
+### [[生产|Production]]
 
-### [[MRP 物料需求计划]]
+### [[MRP 物料需求计划|MRP]]
 
-### [[人力资源]]
+### [[人力资源|Human Resources]]
 
-### [[报表]]
+### [[报表|Reports]]
 
-### [[SBO 菜单视图]]
+### [[SBO 菜单视图|SBO Menu View]]
 
-### [[SBO 菜单工具]]
+### [[SBO 菜单工具|SBO Menu Tools]]
 
-### [[SBO 菜单窗口]]
+### [[SBO 菜单窗口|SBO Menu Window]]
 
-### [[SBO 菜单帮助]]
+### [[SBO 菜单帮助|SBO Menu Help]]
 
-### [[原则]]
+### [[原则|Concepts]]
 
 ---
 ![beaslogo](http://blog.beas-support.com/beas-logo.png)
