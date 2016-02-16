@@ -71,6 +71,7 @@
 - [[备料|Allocation]]
 - [[变量生产|Variant production]]
 - [[生产数据采集|Factory Data Capture]]
+
 ### [[MRP 物料需求计划|MRP]]
 
 ### [[人力资源|Human Resources]]
