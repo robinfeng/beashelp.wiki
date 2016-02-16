@@ -1,6 +1,6 @@
 ## beas 用户界面
 ---
-beas is completely integrated into SAP Business One but it can be started outside of  SAP Business One as well.
+beas 可以与 SAP Business One 完全集成，而且可以单独运行。
  
 - [[窗口控制|Window control]]
 
