@@ -34,8 +34,13 @@
 - [[事件|Events]]
 
 ### [[财务|Financials]]
+- [[分支|Branches]]
+- [[成本分析|Cost accounting]]
 
 ### [[销售|Sales]]
+- [[报价、销售订单|Quotation, Sales order]]
+- [[计算|Calculation]]
+- [[前期计算|Precalculation]]
 
 ### [[采购|Purchase]]
 
