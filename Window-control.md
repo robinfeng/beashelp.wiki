@@ -65,7 +65,7 @@ Most of the functions can also be accessed via right click menu.
 |Ctrl+V|插入剪贴板中的内容|
 |Ctrl+N+U|打开自定义扩展窗口|
 |Ctrl+A+A|Click on text field opens translation menu. Matching of entries via beas cloud. With an account in beas portal, translations can be corrected here. Changes are distributed automatically with the next update.|
-|Ctrl+double click|The selected object can be changed. Changes are stored in project folder.|
+|Ctrl+double click|修改选中的对象，并将修改保存至项目文件夹.|
 
 参考 [[表格设置|Form settings]]
 
