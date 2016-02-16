@@ -31,10 +31,20 @@
 ### [[报表|Reports]]
 
 ### [[SBO 菜单视图|SBO Menu View]]
+- [[系统消息|System information]]
 
 ### [[SBO 菜单工具|SBO Menu Tools]]
+- [[表格设置|Form settings]]
+- [[错误日志、提醒、警报|Error log, Notes, Warnings]]
+- [[SQL查询|Queries-SQL]]
+- [[活动用户|Active user]]
+- [[预览窗口|Preview window]]
+- [[系统|System]]
+- [[自定义扩展|Customized extensions]]
 
 ### [[SBO 菜单窗口|SBO Menu Window]]
+- [[颜色|Colors]]
+- [[消息活动|Messages activities]]
 
 ### [[SBO 菜单帮助|SBO Menu Help]]
 - [[服务支持|Serviceportal]]
