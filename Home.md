@@ -1,8 +1,10 @@
-Welcome to the beashelp wiki!
+## Welcome to the beashelp wiki!
 
-[[介绍|]]
-[[安装说明]]
-[[管理]]
+###[[介绍|]]
+
+###[[安装说明]]
+
+###[[管理]]
 [[财务]]
 [[销售]]
 [[采购]]
@@ -16,7 +18,6 @@ Welcome to the beashelp wiki!
 [[SBO 菜单窗口]]
 [[SBO 菜单帮助]]
 [[原则]]
-[[质检|Quality-control]]
 
 ---
 ![My Unicorn](https://github.com/unicorn.png)
