@@ -58,12 +58,12 @@ Most of the functions can also be accessed via right click menu.
 ### 快捷键
 |键|说明|
 |---|---|
-|Ctrl+Shift+ I|Opens the debug window|
-|Ctrl+N+B|Opens beas script window settings|
-|Ctrl+Shift+P|Copy print screen to clipboard|
-|Ctrl+C|Copy|
-|Ctrl+V|Insert content of the clipboard|
-|Ctrl+N+U|Window for customized extensions|
+|Ctrl+Shift+ I|打开调试窗口|
+|Ctrl+N+B|打开 beas 脚本编辑窗口|
+|Ctrl+Shift+P|复制当前屏幕到剪贴板|
+|Ctrl+C|复制|
+|Ctrl+V|插入剪贴板中的内容|
+|Ctrl+N+U|打开自定义扩展窗口|
 |Ctrl+A+A|Click on text field opens translation menu. Matching of entries via beas cloud. With an account in beas portal, translations can be corrected here. Changes are distributed automatically with the next update.|
 |Ctrl+double click|The selected object can be changed. Changes are stored in project folder.|
 
