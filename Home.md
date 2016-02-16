@@ -39,6 +39,15 @@
 ### [[SBO 菜单帮助|SBO Menu Help]]
 
 ### [[原则|Concepts]]
+- [[产品成本分析|Post-calculation]]
+- [[资源|Resources]]
+- [[费用成本|Overhead costs]]
+- [[损耗/报废|Scrap/Cut-off]]
+- [[倒冲|Backflushing]]
+- [[排程|Scheduling]]
+- [[定价|Pricing]]
+- [[终端程序|Terminal application]]
+- [[任务|Tasks]]
 
 ---
 ![beaslogo](http://blog.beas-support.com/beas-logo.png)
