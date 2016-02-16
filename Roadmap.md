@@ -24,8 +24,17 @@ hmtoggle_plus1	Internal / external maintenance
 •	Extension in service portal
 •	Extensions in item version control
 •	Import object for items, CAD-interfaces in later patches
- 
- 
- 
-hmtoggle_plus1	Program extensions
- 
+
+### [[beas 9.0 PL: 03]]
+
+### [[beas 9.0 PL: 04]]
+
+### [[beas 9.0 PL: 05]]
+
+### [[beas 9.0 PL: 06]]
+
+### [[beas 9.0 PL: 07]]
+
+### [[beas 9.0 PL: 08]]
+
+### [[beas 9.0 PL: 09]]
