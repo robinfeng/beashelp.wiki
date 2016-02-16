@@ -1,3 +1,6 @@
+## 介绍
+---
+
 ### beas - extension for SAP Business One
  
 With beas you got a comprehensive solution for small and mid-sized manufacturing enterprises, fully integrated into SAP Business One. you got a comprehensive solution for small and mid-sized manufacturing enterprises, fully integrated into SAP B1.
