@@ -36,28 +36,22 @@
 客户自定义窗口有一个附加的蓝色标记 ![SpecLogo](http://portal.beascloud.com/docs/help/online_eng/kundenspezfenster.jpg). Windows containing customized extensions have a red dot next to the beas icon.
 In some screen in the right bottom corner binoculars, spyglasses are shown, indicating that the list contains more entries than currently displayed. A filter has been applied.
  
- 
-Tool bar
+### 工具条
 
- 
+![Toolbar](http://portal.beascloud.com/docs/help/online_eng/embim2.jpg)
+
 In the tool bar the main functions are available ( move the cursor on the icon, the function is displayed)
 Most of the functions can also be accessed via right click menu.
- 
- 
- 
-Icons in beas windows
-tool-verweis
-Reference arrow. Opens additional information regarding the information currently displayed (e.g. item master for an item entry) or it opens a text editor
-tool-dropdown
-Opens a drop down list (window below the entry field) to select information. Selection is done using the cursor buttons or pressing the initial letter
-tool-auswahl
-Opens a selection window (separate window). This function is always available when the selection list is very large (e.g. for items)
-tool-lupe
-Expanded view of the entry. For texts, e.g., view of a report, for pictures view with an appropriate viewer program, e.g. Acrobat&reg; Reader for PDF files
-tool-kamera-ja
-An image can be stored here. If selected in this manner, this file is copied into a common folder and is available for viewing
-tool-kamera-nein
-The selected image can be removed.
+
+### 在 beas 窗口中的图标
+|图标|说明|
+|---|---|
+|![tool-verweis](http://portal.beascloud.com/docs/help/online_eng/tool-verweis.gif)|Reference arrow. Opens additional information regarding the information currently displayed (e.g. item master for an item entry) or it opens a text editor|
+|![tool-dropdown](http://portal.beascloud.com/docs/help/online_eng/tool-dropdown.gif)|Opens a drop down list (window below the entry field) to select information. Selection is done using the cursor buttons or pressing the initial letter|
+|![tool-auswahl](http://portal.beascloud.com/docs/help/online_eng/tool-auswahl.gif)|Opens a selection window (separate window). This function is always available when the selection list is very large (e.g. for items)|
+|![tool-lupe](http://portal.beascloud.com/docs/help/online_eng/tool-lupe.gif)|Expanded view of the entry. For texts, e.g., view of a report, for pictures view with an appropriate viewer program, e.g. Acrobat&reg; Reader for PDF files|
+|![tool-kamera-ja](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-ja.gif)|An image can be stored here. If selected in this manner, this file is copied into a common folder and is available for viewing|
+|![tool-kamera-nein](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-nein.gif)|The selected image can be removed.|
  
  
  
