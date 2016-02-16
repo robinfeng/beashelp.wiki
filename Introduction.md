@@ -13,3 +13,5 @@ The documentation reflects the structure of the beas-menu "Standard".
 ### [[单据结构|Documentation structure]]
 
 ### [[集成 SAP B1|Integration into SAP B1]]
+
+### [[版权|Copyrights]]
