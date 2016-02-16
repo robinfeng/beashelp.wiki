@@ -17,3 +17,9 @@ The documentation reflects the structure of the beas-menu "Standard".
 ### [[版权|Copyrights]]
 
 ### [[产品生命周期|Product life cycle management]]
+
+### [[路线图|Roadmap]]
+
+### [[兼容性|Compatibility]]
+
+### [[beas 用户界面|beas user interface]]
