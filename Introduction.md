@@ -15,3 +15,5 @@ The documentation reflects the structure of the beas-menu "Standard".
 ### [[集成 SAP B1|Integration into SAP B1]]
 
 ### [[版权|Copyrights]]
+
+### [[产品生命周期|Product life cycle management]]
