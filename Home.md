@@ -2,7 +2,7 @@
 
 ###[[介绍|Introduction]]
 
-###[[安装说明]]
+###[[安装说明|Installation Instructions]]
 
 ###[[管理]]
 
