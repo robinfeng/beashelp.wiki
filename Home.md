@@ -24,6 +24,14 @@
 - [[调整和设置|Adjustment and setup]]
 
 ###[[管理|Administration]]
+- [[更改公司|Chage company]]
+- [[系统初始化|System initialization]]
+- [[设置|Setup]]
+- [[数据导入/导出|Data import/export]]
+- [[工具程序|Utility programs]]
+- [[许可证|License]]
+- [[Add-on 管理器(beas)|Add-on manager (be.as)]]
+- [[事件|Events]]
 
 ### [[财务|Financials]]
 
