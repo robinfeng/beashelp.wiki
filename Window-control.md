@@ -52,36 +52,21 @@ Most of the functions can also be accessed via right click menu.
 |![tool-lupe](http://portal.beascloud.com/docs/help/online_eng/tool-lupe.gif)|Expanded view of the entry. For texts, e.g., view of a report, for pictures view with an appropriate viewer program, e.g. Acrobat&reg; Reader for PDF files|
 |![tool-kamera-ja](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-ja.gif)|An image can be stored here. If selected in this manner, this file is copied into a common folder and is available for viewing|
 |![tool-kamera-nein](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-nein.gif)|The selected image can be removed.|
- 
- 
- 
- 
-See Form settings
- 
- 
-Hot keys
-Key
-Meaning
-Ctrl+Shift+ I
-Opens the debug window
-Ctrl+N+B
-Opens beas script window settings
-Ctrl+Shift+P
-Copy print screen to clipboard
-Ctrl+C
-Copy
-Ctrl+V
-Insert content of the clipboard
-Ctrl+N+U
-Window for customized extensions
-Ctrl+A+A
-Click on text field opens translation menu. Matching of entries via beas cloud.
-With an account in beas portal, translations can be corrected here. Changes are distributed automatically with the next update.
-Ctrl+double click
-The selected object can be changed. Changes are stored in project folder.
-See
-Change Objects
-Siehe Formulareinstellungen
- 
-zurück zu Benutzeroberfläche
- 
+
+参考 [[表格设置|Form settings]]
+
+### 快捷键
+|键|说明|
+|---|---|
+|Ctrl+Shift+ I|Opens the debug window|
+|Ctrl+N+B|Opens beas script window settings|
+|Ctrl+Shift+P|Copy print screen to clipboard|
+|Ctrl+C|Copy|
+|Ctrl+V|Insert content of the clipboard|
+|Ctrl+N+U|Window for customized extensions|
+|Ctrl+A+A|Click on text field opens translation menu. Matching of entries via beas cloud. With an account in beas portal, translations can be corrected here. Changes are distributed automatically with the next update.|
+|Ctrl+double click|The selected object can be changed. Changes are stored in project folder.|
+
+参考 [[表格设置|Form settings]]
+
+[[beas 用户界面|beas user interface]] 
