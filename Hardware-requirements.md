@@ -2,16 +2,16 @@
 ---
 
 ### MSSQL-Data base server:
-Minimal hardware requirements for non-hosted environments: SAP specifications apply here.
- 
+None-hosted 环境的最小硬件需求, 参考 SAP 相关规格说明
+
 ### HANA-Data base server
-Please regard SAP specifications. For memory requirement, we recommend to calculate with 20% additional requirement.
+参考 SAP 相关规格说明. 建议增加 20% 的附加内存
  
-### Minimal hardware requirements for hosted environments (terminal server):
-(Data base not on the terminal server)
-Please regard SAP specifications. Per terminal, we recommend to calculate with 20% additional memory requirement.
-_*Note:*_
-The clients require access to the %temp%-folder. This folder may not be deleted after logoff.
+### Minimal hardware requirements for hosted environments (终端服务器):
+(数据库不在终端服务器上)
+参考 SAP 相关规格说明. 每个终端, 建议增加 20% 的附加内存
+_*说明:*_
+客户端需要访问 %temp% 文件夹. 此文件夹在注销前不可删除
  
 ### Minimum hardware requirements Client (MSSQL and HANA)
 Please regard SAP specifications.
