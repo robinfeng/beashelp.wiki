@@ -72,7 +72,7 @@
 - [[质量控制|Quality control]]
 - [[备料|Allocation]]
 - [[变量生产|Variant production]]
-- [[生产数据采集|Factory Data Capture]]
+- [[工厂数据采集|Factory Data Capture]]
 
 ### [[MRP 物料需求计划|MRP]]
 - [[MRP 场景|MRP Wizard]]
