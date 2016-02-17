@@ -34,12 +34,12 @@ Other components of Hard and Software need to be checked and released by beas.
 ### FDC-设备
 
 |设备|需求|
-|---||---|
+|---|---|
 |Kaba B-NET 9520|Operating system on the device needs to be current and original, it may not be manipulated|
 |Kaba B-WEB 9520|[下载规格表](https://beasgroupag.sharepoint.com/_layouts/15/guestaccess.aspx?guestaccesstoken=NjGM5%2bA3oY4o2FOzBhmzBeoJ1j%2bI%2bdxinXK335uZhKo%3d&docid=0f0fd8a836cf44adc8437165f39705f11)|
 |Kaba B-Eco|Not available in DE / AT / CH. [下载规格表](https://beasgroupag.sharepoint.com/_layouts/15/guestaccess.aspx?guestaccesstoken=LQjkEomHtDEUOWcO9hjwAzlhKxUoizoSTST%2b5qGAFNo%3d&docid=01782ba6ed3c04aa0a1826fa782c6c7a1)|
 
-See: required licenses
+See: [[beas 安装|beas installation]]
 
 ---
 返回 [[主页|Home]]
