@@ -14,28 +14,20 @@ _*说明:*_
 客户端需要访问 %temp% 文件夹. 此文件夹在注销前不可删除
  
 ### Minimum hardware requirements Client (MSSQL and HANA)
-Please regard SAP specifications.
-beas requires depending on used modules between 0,5 and 1 GB memory. Please include in calculation.
-If other AddOns are used memory requirement is even higher.
- 
+参考 SAP 相关规格说明.
+beas 依赖启用的模块, 需要 0.5 GB 至 1 GB 内存. 需额外计算
+若使用其它 Addon 需要更多内存
  
 ### Mobile Solution
-for using mobile devices
-Component
-Requirements
-Operating system
-operating systems: Windows CE 6.0 and Windows Mobile 6.5 and higher, Android, iOS.
-Supported browsers: Safari, Opera, Chrome, Firefox, Microsoft Internet Explorer from Version 6)
-Screen resolution
-minimum 240x240
-Used technology
-HTML, Ajax, Javascript
-Webserver
-Tomcat (delivered by SAP), Apache by XAMPP
-Recommended device
-Motorola MC9200 Download Data sheet
- 
-For barcode support, drivers need to be installed to transfer barcode to keyboard
+使用移动终端设备
+|组件|需求|
+|---|---|
+|操作系统|operating systems: Windows CE 6.0 and Windows Mobile 6.5 and higher, Android, iOS.Supported browsers: Safari, Opera, Chrome, Firefox, Microsoft Internet Explorer from Version 6)|
+|屏幕解析度|最小 240x240|
+|技术|HTML, Ajax, Javascript|
+|Web 服务器|Tomcat (delivered by SAP), Apache by XAMPP|
+|建议设备|Motorola MC9200 Download Data sheet
+ For barcode support, drivers need to be installed to transfer barcode to keyboard|
  
  
 Other components of Hard and Software need to be checked and released by beas.
