@@ -26,7 +26,7 @@ beas 依赖启用的模块, 需要 0.5 GB 至 1 GB 内存. 需额外计算
 |屏幕解析度|最小 240x240|
 |技术|HTML, Ajax, Javascript|
 |Web 服务器|Tomcat (delivered by SAP), Apache by XAMPP|
-|建议设备|Motorola MC9200 Download Data sheet
+|建议设备|Motorola MC9200 [下载规格表](https://www.zebra.com/us/en/products/mobile-computers/handheld/mc9200/mc9200-spec-sheet-en.html)
  For barcode support, drivers need to be installed to transfer barcode to keyboard|
  
  
