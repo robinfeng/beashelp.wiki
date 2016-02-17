@@ -1,5 +1,7 @@
 ## Welcome to the beashelp wiki!
 
+原文链接: [http://portal.beascloud.com/docs/help/online_eng/](http://portal.beascloud.com/docs/help/online_eng/)
+ 
 ###[[介绍|Introduction]]
 
 - [[文档结构|Documentation structure]]

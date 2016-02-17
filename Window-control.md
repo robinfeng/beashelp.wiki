@@ -40,16 +40,16 @@
 
 ![Toolbar](http://portal.beascloud.com/docs/help/online_eng/embim2.jpg)
 
-In the tool bar the main functions are available ( move the cursor on the icon, the function is displayed)
-Most of the functions can also be accessed via right click menu.
+主要功能可以通过工具条访问 (将光标移动至光标上, 即显示功能名称)
+许多功能可以通过右键菜单访问.
 
 ### 在 beas 窗口中的图标
 |图标|说明|
 |---|---|
 |![tool-verweis](http://portal.beascloud.com/docs/help/online_eng/tool-verweis.gif)|参考箭头. 基于当前显示的信息打开另一个详细信息窗口 (例如, 基于当前的物料显示其物料主数据信息) 或打开一个文本编辑器|
-|![tool-dropdown](http://portal.beascloud.com/docs/help/online_eng/tool-dropdown.gif)|Opens a drop down list (window below the entry field) to select information. Selection is done using the cursor buttons or pressing the initial letter|
-|![tool-auswahl](http://portal.beascloud.com/docs/help/online_eng/tool-auswahl.gif)|Opens a selection window (separate window). This function is always available when the selection list is very large (e.g. for items)|
-|![tool-lupe](http://portal.beascloud.com/docs/help/online_eng/tool-lupe.gif)|Expanded view of the entry. For texts, e.g., view of a report, for pictures view with an appropriate viewer program, e.g. Acrobat&reg; Reader for PDF files|
+|![tool-dropdown](http://portal.beascloud.com/docs/help/online_eng/tool-dropdown.gif)|打开一个下拉列表选择项目 (位于文本框下方). 可通过鼠标点击或输入首字母选择|
+|![tool-auswahl](http://portal.beascloud.com/docs/help/online_eng/tool-auswahl.gif)|打开一个选择窗口 (独立的窗口). 此功能用于选择较多的数据 (例如, 物料)|
+|![tool-lupe](http://portal.beascloud.com/docs/help/online_eng/tool-lupe.gif)|记录的扩展视图. 用于文本, 例如, 一个报表视图; 用于查看图片, 例如 用 Acrobat Reader 打开 PDF 文件|
 |![tool-kamera-ja](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-ja.gif)|保存一个图片. 若使用此方式, 则该文件被复制到一个普通文件夹并用于查看|
 |![tool-kamera-nein](http://portal.beascloud.com/docs/help/online_eng/tool-kamera-nein.gif)|移除选中的图片|
 
