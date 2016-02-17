@@ -1,17 +1,30 @@
 ## 路线图
 ---
-Previous extensions
-see
-beas 9.0 PL: 03, beas 9.1 PL: 04, beas 9.1 PL: 05, beas 9.1 PL: 06, beas 9.1 PL: 07, beas 9.1 PL: 08
-Product life cycle management
- 
- 
+
+- [[beas 9.0 PL: 03-]]
+
+- [[beas 9.1 PL: 04]]
+
+- [[beas 9.1 PL: 05]]
+
+- [[beas 9.1 PL: 06]]
+
+- [[beas 9.1 PL: 07]]
+
+- [[beas 9.1 PL: 08]]
+
+- [[beas 9.1 PL: 09]]
+
+---
+
 Next to stabilizing and extending existing functions, the following is planned:
  
-hmtoggle_plus1	More SAP HANA
- 
-hmtoggle_plus1	SAP B1 9.2 - Support
- 
++ More SAP HANA
+  beas supports more SAP B1 HANA-functions. Fiori Style will be the leading design werden. Lumirar support, Service Layer, Enterprise Search will be supported.
+
++ SAP B1 9.2 - Support
+  Support is planned for beginning of 2016 geplant, 2-3 weeks after the release of SAP B1 9.2
+
 hmtoggle_plus1	Item version control
  
  
@@ -25,18 +38,5 @@ hmtoggle_plus1	Internal / external maintenance
 •	Extensions in item version control
 •	Import object for items, CAD-interfaces in later patches
 
-### [[beas 9.0 PL: 03]]
-
-### [[beas 9.1 PL: 04]]
-
-### [[beas 9.1 PL: 05]]
-
-### [[beas 9.1 PL: 06]]
-
-### [[beas 9.1 PL: 07]]
-
-### [[beas 9.1 PL: 08]]
-
-### [[beas 9.1 PL: 09]]
 
 返回 [[主页|Home]]
