@@ -125,7 +125,7 @@
 
 ### [[原则|Concepts]]
 - [[产品成本分析|Post-calculation]]
-- [[资源|Resources]]
+- [[资源|Concepts > Resources]]
 - [[费用成本|Overhead costs]]
 - [[损耗/报废|Scrap/Cut-off]]
 - [[倒冲|Backflushing]]
