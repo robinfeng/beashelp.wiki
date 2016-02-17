@@ -16,7 +16,9 @@
     + [[颜色选择|Color selection]]
     + [[图像选择|Image selection]]
   + [[调试窗口|Debug window]]
- 
+
+---
+
 所有 beas 窗口的右下角都有一个 beas 的 Logo ![BeasLogo](http://portal.beascloud.com/docs/help/online_eng/beaslogo.jpg) 
 每个窗口都有一个统一基础布局:
  
