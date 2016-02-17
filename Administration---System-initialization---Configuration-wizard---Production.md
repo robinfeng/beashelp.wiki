@@ -17,6 +17,7 @@
 ---
 
 This section describes the setting options of the Configuration Wizard in the "Production" tab.
+
 ---
 - [[主数据|Administration > System initialization > Configuration wizard > Production > Master data]]
 - [[创建|Administration > System initialization > Configuration wizard > Production > Create]]
