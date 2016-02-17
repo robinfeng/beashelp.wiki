@@ -20,6 +20,7 @@ beas 依赖启用的模块, 需要 0.5 GB 至 1 GB 内存. 需额外计算
  
 ### Mobile Solution
 使用移动终端设备
+
 |组件|需求|
 |---|---|
 |操作系统|operating systems: Windows CE 6.0 and Windows Mobile 6.5 and higher, Android, iOS.Supported browsers: Safari, Opera, Chrome, Firefox, Microsoft Internet Explorer from Version 6)|
