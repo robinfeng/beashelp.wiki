@@ -1,4 +1,4 @@
 ## 数据导入/导出
 ---
 
-- [[导入|Import]]
+- [[导入|Administration > Data import/export > Import]]
