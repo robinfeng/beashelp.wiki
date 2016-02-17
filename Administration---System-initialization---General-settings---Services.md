@@ -12,7 +12,7 @@ beas 提供一个扩展的消息系统. 考虑以下设置:
 
 |选项|说明|
 |---|---|
-|Update messages (minutes)｜interval is considered by beas - message system <br>See messages|
+|Update messages (minutes)|interval is considered by beas - message system <br>See messages|
 |Time to lock the screen (Minutes)|only supported within  SAP Business One - environment. If beas is started without SAP Business One this option is ignored. Workaround: use Windows screen saver|
 
 ---
