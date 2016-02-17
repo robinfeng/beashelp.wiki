@@ -1,7 +1,7 @@
 ## 系统初始化
 ---
 
-- [[常规设置|Administration - System initialization - General settings]]
+- [[常规设置|Administration > System initialization > General settings]]
 - [[单据设置|Administration > System initialization > Document settings]]
 - [[设置向导|Administration > System initialization > Configuration wizard]]
 - [[工作站设置向导|Administration > System initialization > Station settings wizard]]
