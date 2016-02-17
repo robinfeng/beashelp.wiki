@@ -1,4 +1,14 @@
 ### 质量控制
+---
+
+- [[质量控制工单|Production > Quality control > Quality control orders]]
+- [[样品页签|Production > Quality control > Samples tab]]
+- [[校验批次|Production > Quality control > Batched to be verified]]
+- [[质量检测方案|Production > Quality control > QC inspection plan]]
+- [[质检模版|Production > Quality control > QC templates]]
+- [[阻止原因|Production > Quality control > Blockage reasons]]
+- [[质检评估原因|Production > Quality control > QC valuation reasons]]
+
 
 be.as 包含一个增强的质量控制模块。通过*生产-质量控制*可以访问
 使用 [QC-检验计划]() 来定义检验计划。然后，可以定义测量标准和不同的规则。
@@ -259,8 +269,8 @@ OK
 评估	
 UDF1 ... UDF4	
 
+---
 
-
-
+返回 [[主页|Home]]
 
 
