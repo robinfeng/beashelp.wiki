@@ -1,6 +1,7 @@
 ## 窗口控制
 ---
 
+- [[窗口控制|Window control]]
   + [[主菜单|Main menu]]
   + [[数据选择|Data selection]]
     + [[多选|Multiple selection]]
