@@ -1,6 +1,13 @@
 ## 管理
 ---
 
+- [[语言|Administration > System initialization > Configuration wizard > Administration > Language]]
+- [[视图|Administration > System initialization > Configuration wizard > Administration > View]]
+- [[打印和报表设置|Administration > System initialization > Configuration wizard > Administration > Print and report settings]]
+- [[其它设置|Administration > System initialization > Configuration wizard > Administration > Further setup]]
+- [[激活模块|Administration > System initialization > Configuration wizard > Administration > Modules to be activated]]
+
+---
 ### Support
 The contact address of the company supported the installation of beas is entered here.
 This address is displayed under HELP / SUPPORT and also under HELP / INFO.
