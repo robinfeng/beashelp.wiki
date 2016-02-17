@@ -1,6 +1,20 @@
 ## 设置向导
 ---
 
+- [[管理|Administration > System initialization > Configuration wizard > Administration]]
+- [[财务|Administration > System initialization > Configuration wizard > Financials]]
+- [[业务伙伴|Administration > System initialization > Configuration wizard > Business Partners]]
+- [[销售|Administration > System initialization > Configuration wizard > Sales]]
+- [[主数据|Administration > System initialization > Configuration wizard > Master Data]]
+- [[生产|Administration > System initialization > Configuration wizard > Production]]
+- [[质检|Administration > System initialization > Configuration wizard > Quality Control]]
+- [[物料管理|Administration > System initialization > Configuration wizard > Materials Management]]
+- [[计算|Administration > System initialization > Configuration wizard > Calculation]]
+- [[考勤|Administration > System initialization > Configuration wizard > Attendance]]
+- [[成本核算|Administration > System initialization > Configuration wizard > Cost Sheet]]
+- [[系统|Administration > System initialization > Configuration wizard > System]]
+
+---
 beas includes a Configuration Wizard. This greatly simplifies the commissioning of SAP Business One and beas.
 The wizard helps project managers to configure the parameters in SAP Business One and beas.
  
@@ -40,18 +54,7 @@ Continue search: resume searching with the same keyword from last position
 The settings text and help text is searched
  
 This section of the Help describes all setting options in the Setup Wizard:
-Administration
-Financials
-Business Partners
-Sales
-Master Data
-Production
-Quality Control
-Materials Management
-Calculation
-Attendance
-Cost Sheet
-System
+
 
 ---
 返回 [[主页|Home]]
