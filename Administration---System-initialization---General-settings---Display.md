@@ -12,8 +12,7 @@
 
 |---|---|
 |Decimal places (0...6)|beas supports own units of measure, per unit, the number of decimals can be set up separately. Units "quantity" are affected. This only refers to display, not to rounding. <br> beas works always with 6 digits. All units except quantities are displayed with the number of digits set up in SAP Business One. It is always calculated with 6 digits. <br> All values, transferred to SAP Business One are rounded by SAP Business One - rules. <br> See units of measure|
-|Separator|Option not supported by beas. Always, Windows regional settings are used.
-For document printing the separator can be set up per country. <br> See Date- and time format|
+|Separator|Option not supported by beas. Always, Windows regional settings are used. <br> For document printing the separator can be set up per country. <br> See Date- and time format|
 
 Separator for thousand
 Option not supported. See "separators"
