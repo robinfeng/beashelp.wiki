@@ -43,4 +43,8 @@ Tax groups
 Click on the "Edit Tax Groups" button to define the tax groups
 
 ---
+
+- [[会计数据|Administration > System initialization > Configuration wizard > Financials > Account allocation]]
+
+---
 返回 [[主页|Home]]
