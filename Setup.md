@@ -1,12 +1,12 @@
 ## 设置
 ---
 
-- [[常规|General]]
-- [[库存|Inventory]]
-- [[预计算|Precalculation]]
-- [[生产|Production]]
-- [[项目|Project]]
-- [[投诉|Complaint]]
+- [[常规|Administration > Setup > General]]
+- [[库存|Administration > Setup > Inventory]]
+- [[预计算|Administration > Setup > Precalculation]]
+- [[生产|Administration > Setup > Production]]
+- [[项目|Administration > Setup > Project]]
+- [[投诉|Administration > Setup > Complaint]]
 
 ---
 返回 [[主页|Home]]
