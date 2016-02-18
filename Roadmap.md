@@ -1,22 +1,15 @@
 ## 路线图
 ---
 
-- [[beas 9.0 PL: 03]]
-
-- [[beas 9.1 PL: 04]]
-
-- [[beas 9.1 PL: 05]]
-
-- [[beas 9.1 PL: 06]]
-
-- [[beas 9.1 PL: 07]]
-
-- [[beas 9.1 PL: 08]]
-
-- [[beas 9.1 PL: 09]]
+- [[文档结构|Documentation structure]]
+- [[集成 SAP B1|Integration into SAP B1]]
+- [[版权|Copyrights]]
+- [[产品生命周期|Product life cycle management]]
+- [[路线图|Roadmap]]
+- [[兼容性|Compatibility]]
+- [[beas 用户界面|beas user interface]]
 
 ---
-
 Next to stabilizing and extending existing functions, the following is planned:
  
 + More SAP HANA
@@ -37,6 +30,24 @@ hmtoggle_plus1	Internal / external maintenance
 •	Extension in service portal
 •	Extensions in item version control
 •	Import object for items, CAD-interfaces in later patches
+
+
+---
+
+- [[beas 9.0 PL: 03]]
+
+- [[beas 9.1 PL: 04]]
+
+- [[beas 9.1 PL: 05]]
+
+- [[beas 9.1 PL: 06]]
+
+- [[beas 9.1 PL: 07]]
+
+- [[beas 9.1 PL: 08]]
+
+- [[beas 9.1 PL: 09]]
+
 
 ---
 
