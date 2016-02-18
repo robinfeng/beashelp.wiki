@@ -9,7 +9,7 @@ For each menu item there is an introduction with description of the main process
 Subsequent, all the fields, settings and screens are described.
 The initial icon shows which information is given in the respective chapter.
 
-!(http://portal.beascloud.com/docs/help/online_eng/embim1.jpg)
+![](http://portal.beascloud.com/docs/help/online_eng/embim1.jpg)
 Basic process descriptions. Links to training materials.
 
 Only descriptions of fields and switches.
