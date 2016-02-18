@@ -6,7 +6,7 @@
 
 ---
 
-The Business performance is included in this module.
+本章节包含成本核算内容.
 
 ---
 
