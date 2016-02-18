@@ -35,4 +35,4 @@ beas 可以与 SAP Business One 完全集成，而且可以单独运行。
 - [[beas 用户界面|beas user interface]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Introduction]]
