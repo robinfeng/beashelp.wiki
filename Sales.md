@@ -1,7 +1,7 @@
 ## 销售
 ---
 
-- [[报价、销售订单|Quotation, Sales order]]
+- [[报价、销售订单|Sales > Quotation, Sales order]]
 - [[计算|Calculation]]
 - [[前期计算|Precalculation]]
 
