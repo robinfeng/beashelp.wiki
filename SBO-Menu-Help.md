@@ -6,6 +6,7 @@
 - [[帮助|SBO Menu Help > Self-help]]
 - [[消息编号|SBO Menu Help > Message numbers]]
 - [[术语表|SBO Menu Help > Glossary]]
+
 ---
 
 SAP Business One upper row : Menu item Help - Dokumentation
