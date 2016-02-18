@@ -15,6 +15,8 @@
 - [[变量生产|Variant production]]
 - [[生产数据采集|Factory Data Capture]]
 
+---
+
 This chapter describes the production module and all related functions. It is the largest and central module of beas.
  
 Important chapters
@@ -68,9 +70,5 @@ Video describes the function "issue only reserved goods" See Edit bill of materi
 Example: Setup and planning for plastic & tools
 20.7.2011
 
- 
- 
- 
- 
 ---
 返回 [[主页|Home]]
