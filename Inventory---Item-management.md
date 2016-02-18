@@ -5,4 +5,4 @@
 - [[批号|Inventory > Item management > Batches]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Inventory]]
