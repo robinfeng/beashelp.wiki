@@ -9,4 +9,4 @@
 - [[编辑交叉参考|Inventory > Item report > Edit cross reference]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Inventory]]
