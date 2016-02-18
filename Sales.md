@@ -2,8 +2,8 @@
 ---
 
 - [[报价、销售订单|Sales > Quotation, Sales order]]
-- [[计算|Calculation]]
-- [[前期计算|Precalculation]]
+- [[计算|Sales > Calculation]]
+- [[前期计算|Sales > Precalculation]]
 
 ---
 
