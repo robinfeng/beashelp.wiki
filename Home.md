@@ -45,8 +45,8 @@
 - [[前期计算|Sales > Precalculation]]
 
 ### [[采购|Purchase]]
-- [[采购收货|Goods receipt]]
-- [[供应商投诉|Supplier complaint]]
+- [[采购收货|Purchase > Goods receipt]]
+- [[供应商投诉|Purchase > Supplier complaint]]
 
 ### [[库存|Inventory]]
 - [[物料报告|Item report]]
