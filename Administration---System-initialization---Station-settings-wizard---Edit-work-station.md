@@ -2,6 +2,7 @@
 ---
 
 - [[设备类型|Administration > System initialization > Station settings wizard > Edit work station > Devices types]]
+
 ---
 
 Above: entry fields
