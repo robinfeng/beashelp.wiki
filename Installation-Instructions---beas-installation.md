@@ -45,4 +45,4 @@ Add-on installation
 Client installation
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
