@@ -15,7 +15,7 @@ Basic process descriptions. Links to training materials.
 Only descriptions of fields and switches.
 
 Ideas and connections which go beyond a basic understanding. Often several different topics involved.
- 
+
 beas-Version
 Documentation refers not to a single beas version, but to all supported versions.
 The indicated version is that one, from which the function is available.
@@ -51,5 +51,7 @@ document-powerpoint
 Link to a Powerpoint presentation
 document-film
 Link to a video
+
+---
 
 返回 [[主页|Home]]
