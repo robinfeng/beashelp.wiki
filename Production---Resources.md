@@ -40,4 +40,4 @@ Edit resource
 Graphic utilization display
  
 ---
-返回 [[主页|Home]]
+返回 [[上层|Production]]
