@@ -1,5 +1,15 @@
 ## 版权
 ---
+
+- [[文档结构|Documentation structure]]
+- [[集成 SAP B1|Integration into SAP B1]]
+- [[版权|Copyrights]]
+- [[产品生命周期|Product life cycle management]]
+- [[路线图|Roadmap]]
+- [[兼容性|Compatibility]]
+- [[beas 用户界面|beas user interface]]
+
+---
 Copyright, Trademarks, Disclaimers
  
 Any documentation materials are subject to change without notice. These materials are provided by beas group AG and its affiliated companies ("beas group" or “beas”) for informational purposes only, without representation or warranty of any kind, and beas group shall not be liable for errors or omissions with respect to the materials. The only warranties for beas group products and services are those that are set forth in the express warranty statements accompanying such products and services, if any. Nothing herein should be construed as constituting an additional warranty.
@@ -36,4 +46,5 @@ Apache is a registered trademark of The Apache Software Foundation.
 Inno Setup Copyright © 1997-2012 Jordan Russell. All rights reserved.
 XGANNT is a registered trademark of NETRONIC Software GmbH
 
+---
 返回 [[主页|Home]]
