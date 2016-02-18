@@ -8,4 +8,4 @@
 - [[说明|SBO Menu Help > Service portal > Notes]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|SBO Menu Help]]
