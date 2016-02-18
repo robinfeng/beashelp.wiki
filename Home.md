@@ -76,11 +76,11 @@
 
 ### [[MRP 物料需求计划|MRP]]
 - [[MRP 场景|MRP > MRP Wizard]]
-- [[订单建议预览|Order recommendation: overview]]
-- [[采购需求|Purchase request]]
-- [[生产需求|Production request]]
-- [[计算时间|Computation time]]
-- [[预测|Forecasts]]
+- [[订单建议预览|MRP > Order recommendation: overview]]
+- [[采购需求|MRP > Purchase request]]
+- [[生产需求|MRP > Production request]]
+- [[计算时间|MRP > Computation time]]
+- [[预测|MRP > Forecasts]]
 
 ### [[人力资源|Human Resources]]
 - [[处理信息|Process information]]
