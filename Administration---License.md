@@ -8,4 +8,4 @@
 - [[服务器变更|Administration > License > Server replacement]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Administration]]
