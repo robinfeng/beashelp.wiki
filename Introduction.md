@@ -19,4 +19,6 @@ It provides not only fast and easy access to all business information but also t
  
 The documentation reflects the structure of the beas-menu "Standard".
 
+---
+
 返回 [[主页|Home]]
