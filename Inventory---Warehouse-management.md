@@ -8,4 +8,4 @@
 - [[库位系统调整|Inventory > Warehouse management > Bin location correction]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Inventory]]
