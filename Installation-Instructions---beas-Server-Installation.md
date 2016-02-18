@@ -52,4 +52,4 @@ Click on " Start/Update Installation" to start the beas server installation. The
 See: [[beas 安装|beas installation]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
