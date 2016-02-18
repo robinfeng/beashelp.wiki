@@ -36,8 +36,8 @@
 - [[事件|Administration > Events]]
 
 ### [[财务|Financials]]
-- [[分支|Branches]]
-- [[成本分析|Cost accounting]]
+- [[分支|Financials > Branches]]
+- [[成本分析|Financials > Cost accounting]]
 
 ### [[销售|Sales]]
 - [[报价、销售订单|Sales > Quotation, Sales order]]
