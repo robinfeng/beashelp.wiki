@@ -7,4 +7,4 @@
 - [[stdpricek423984|SBO Menu Help > Message numbers > stdpricek423984]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|SBO Menu Help]]
