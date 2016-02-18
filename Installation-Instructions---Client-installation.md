@@ -53,4 +53,4 @@ If beas is installed on a terminal server, please make sure, the environment var
 See: [[beas 安装|beas installation]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
