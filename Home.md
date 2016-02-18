@@ -40,9 +40,9 @@
 - [[成本分析|Cost accounting]]
 
 ### [[销售|Sales]]
-- [[报价、销售订单|Quotation, Sales order]]
-- [[计算|Calculation]]
-- [[前期计算|Precalculation]]
+- [[报价、销售订单|Sales > Quotation, Sales order]]
+- [[计算|Sales > Calculation]]
+- [[前期计算|Sales > Precalculation]]
 
 ### [[采购|Purchase]]
 - [[采购收货|Goods receipt]]
