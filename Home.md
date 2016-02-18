@@ -60,7 +60,7 @@
 - [[物料管理|Inventory > Item management]]
 
 ### [[生产|Production]]
-- [[资源|Resources]]
+- [[资源|Production > Resources]]
 - [[生产工单常规|Work order]]
 - [[项目管理|Project management]]
 - [[里程碑|Milestones]]
