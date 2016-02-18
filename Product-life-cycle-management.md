@@ -1,5 +1,15 @@
 ## 产品生命周期管理
 ---
+
+- [[文档结构|Documentation structure]]
+- [[集成 SAP B1|Integration into SAP B1]]
+- [[版权|Copyrights]]
+- [[产品生命周期|Product life cycle management]]
+- [[路线图|Roadmap]]
+- [[兼容性|Compatibility]]
+- [[beas 用户界面|beas user interface]]
+
+---
 hmtoggle_plus1	Version number configuration
  
 hmtoggle_plus1	Compatibility of beas with SAP Business One
@@ -62,4 +72,5 @@ Please inform yourself regularly on this page.
  
 For further details please refer to the general terms and agreements of beas group AG
 
+---
 返回 [[主页|Home]]
