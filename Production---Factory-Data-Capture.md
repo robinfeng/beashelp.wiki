@@ -10,4 +10,21 @@
 - [[工单注销|Production > Factory data capture > WO logoff]]
 
 ---
+Factory data capture provides an overview on all work orders which is always up to date, a simple reporting of work order times, statuses and quantities.
+ 
+Data can be registered via WEB and PC. Functions are made available in "Apps" summarized in the program group "Terminal".
+Apps can be grouped individually, extended and adjusted.
+ 
+Apps are divided into main groups
+Attendance
+Production
+Materials management
+ 
+See
+Terminal
+Program group administration
+ 
+ 
+see Terminal
+---
 返回 [[上层|Production]]
