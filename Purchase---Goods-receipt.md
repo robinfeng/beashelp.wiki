@@ -6,4 +6,4 @@
 - [[未清采购订单|Purchase > Goods receipt > Open purchase orders]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Purchase]]
