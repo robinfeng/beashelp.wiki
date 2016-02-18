@@ -9,6 +9,8 @@
 - [[报表设置|Administration > System initialization > Report settings]]
 
 ---
+
 使用系统初始化功能, 自定义所需的功能和定义默认设置
+
 ---
 返回 [[主页|Home]]
