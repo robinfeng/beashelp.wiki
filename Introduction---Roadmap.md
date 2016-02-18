@@ -51,4 +51,4 @@ hmtoggle_plus1	Internal / external maintenance
 
 ---
 
-返回 [[主页|Home]]
+返回 [[上层|Introduction]]
