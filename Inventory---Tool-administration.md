@@ -4,4 +4,4 @@
 - [[编辑工具|Inventory > Tool administration > Edit tools]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Inventory]]
