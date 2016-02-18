@@ -1,4 +1,5 @@
 ## 介绍
+
 ---
 - [[文档结构|Documentation structure]]
 - [[集成 SAP B1|Integration into SAP B1]]
@@ -8,6 +9,7 @@
 - [[兼容性|Compatibility]]
 - [[beas 用户界面|beas user interface]]
 ---
+
 ### beas - extension for SAP Business One
  
 With beas you got a comprehensive solution for small and mid-sized manufacturing enterprises, fully integrated into SAP Business One. you got a comprehensive solution for small and mid-sized manufacturing enterprises, fully integrated into SAP B1.
