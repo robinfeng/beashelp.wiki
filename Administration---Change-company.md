@@ -16,4 +16,4 @@ With this function the company or user can be changed without restart. The syste
 
 ---
 
-返回 [[主页|Home]]
+返回 [[上层|Administration]]
