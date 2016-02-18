@@ -9,4 +9,4 @@
 - [[投诉|Administration > Setup > Complaint]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Administration]]
