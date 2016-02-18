@@ -75,7 +75,7 @@
 - [[工厂数据采集|Production > Factory Data Capture]]
 
 ### [[MRP 物料需求计划|MRP]]
-- [[MRP 场景|MRP Wizard]]
+- [[MRP 场景|MRP > MRP Wizard]]
 - [[订单建议预览|Order recommendation: overview]]
 - [[采购需求|Purchase request]]
 - [[生产需求|Production request]]
