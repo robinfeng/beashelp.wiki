@@ -70,4 +70,7 @@
 
 参考 [[表格设置|Form settings]]
 
-[[beas 用户界面|beas user interface]] 
+[[beas 用户界面|beas user interface]]
+
+---
+返回 [[主页|Home]]
