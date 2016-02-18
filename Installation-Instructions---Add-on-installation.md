@@ -34,4 +34,4 @@ Do not install the SAP Business One 32-Bit and 64-Bit version in parallel.
 See: [[beas 安装|beas installation]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
