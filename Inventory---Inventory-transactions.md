@@ -9,4 +9,4 @@
 - [[预留清单|Inventory > Inventory transactions > Reservation list]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Inventory]]
