@@ -27,4 +27,4 @@ Download a database suitable for your MS SQL server from our service portal. We 
 8. The training data base is displayed. Logon with manager/manager
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
