@@ -1,5 +1,15 @@
 ## 兼容性
 ---
+
+- [[文档结构|Documentation structure]]
+- [[集成 SAP B1|Integration into SAP B1]]
+- [[版权|Copyrights]]
+- [[产品生命周期|Product life cycle management]]
+- [[路线图|Roadmap]]
+- [[兼容性|Compatibility]]
+- [[beas 用户界面|beas user interface]]
+
+---
 Compatibility beas with SAP Business One
  
 System
@@ -32,14 +42,13 @@ SAP 9.1
 beas 9.1-004-xxx-xxx
 beas 9.1-004-xxx-xxx
 
- 
-Data base Compatibility
+### Data base Compatibility
 Al MSSQL- and HANA-Versions are supported, which are supported by SAP Business One
- 
-Windows-OS
+
+### Windows-OS
 By server and client all Windows versions are supported, which are supported by SAP Business One
- 
-Functional Compatibility
+
+### Functional Compatibility
 SAP Business One - Version
 SAP Business One - Function
 Compatibility
@@ -79,4 +88,5 @@ SAP Business One introduced the feature "cancellation" for sales documents. It i
  
 28.5.2014
 
+---
 返回 [[主页|Home]]
