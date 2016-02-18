@@ -1,6 +1,11 @@
 ## 采购
 ---
 
+- [[采购收货|Purchase > Goods receipt]]
+- [[供应商投诉|Purchase > Supplier complaint]]
+
+---
+
 There the goods receipt is located.
  
 hmtoggle_plus1	Extended UDF's
