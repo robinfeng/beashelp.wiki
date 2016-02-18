@@ -13,4 +13,4 @@
 - [[其它错误|SBO Menu Help > Self help > Other errors]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|SBO Menu Help]]
