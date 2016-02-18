@@ -1,12 +1,6 @@
 ## 交货
----
-
-- [[报价、销售订单|Quotation, Sales order]]
-- [[计算|Calculation]]
-- [[前期计算|Precalculation]]
 
 ---
-
 Deliver items which have been reserved before using the function Sales order - right click - deliver
 Additional Information for the delivery can be added, which are transferred to the subsequent document.
  
@@ -63,4 +57,4 @@ Production - Link
 back to customer order
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Sales > Quotation, Sales order]]
