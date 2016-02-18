@@ -47,10 +47,4 @@ beas needs to access some fields in quotation or sales order. These fields need 
 Affected fields:
 
 ---
-
-- [[报价、销售订单|Quotation, Sales order]]
-- [[计算|Calculation]]
-- [[前期计算|Precalculation]]
-
----
-返回 [[主页|Home]]
+返回 [[上层|Sales]]
