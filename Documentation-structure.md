@@ -1,16 +1,21 @@
-## 目录结构
+## 文档结构
 ---
-The documentation is organized according to the menu structure.
+
+此文档的结构与系统菜单结构一致.
  
-For each menu item there is an introduction with description of the main processes. You find links to detailed training materials on the respective issue. linktraining
+For each menu item there is an introduction with description of the main processes. You find links to detailed training materials on the respective issue. 
+
+[Information](http://portal.beascloud.com/docs/help/online_eng/linktraining.jpg)
 Subsequent, all the fields, settings and screens are described.
 The initial icon shows which information is given in the respective chapter.
- 
 
+[](http://portal.beascloud.com/docs/help/online_eng/embim1.jpg)
 Basic process descriptions. Links to training materials.
- 
+
+[](http://portal.beascloud.com/docs/help/online_eng/embim1.jpg)
 Only descriptions of fields and switches.
- 
+
+[](http://portal.beascloud.com/docs/help/online_eng/embim1.jpg)
 Ideas and connections which go beyond a basic understanding. Often several different topics involved.
  
 beas-Version
