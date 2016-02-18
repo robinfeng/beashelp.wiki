@@ -29,4 +29,4 @@ beas access parameters
 - [[beas INI 的设计|Design of the be.as INI]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
