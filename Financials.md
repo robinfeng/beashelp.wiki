@@ -1,5 +1,10 @@
 ## 分支
+---
 
+- [[分支|Branches]]
+- [[成本分析|Cost accounting]]
+
+---
 
 The multi-branch solution is supported by beas 9.0 from patch 4.
 In beas documents you select the target warehouse. Thus, the branch is determined.
@@ -21,10 +26,4 @@ beas does not check if at posting the correct warehouse was used. Please make su
  
 As of 11/24/2014
 
----
-
-- [[分支|Branches]]
-- [[成本分析|Cost accounting]]
-
----
 返回 [[主页|Home]]
