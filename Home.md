@@ -61,9 +61,9 @@
 
 ### [[生产|Production]]
 - [[资源|Production > Resources]]
-- [[生产工单常规|Work order]]
-- [[项目管理|Project management]]
-- [[里程碑|Milestones]]
+- [[生产工单常规|Production > Work order]]
+- [[项目管理|Production > Project management]]
+- [[里程碑|Production > Milestones]]
 - [[销售订单vs生产工单|Customer order for work order]]
 - [[生产成本分析|Post calculation (final costing)]]
 - [[内部投诉|Internal complaint]]
