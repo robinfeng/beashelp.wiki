@@ -7,4 +7,4 @@
 - [[CKS.DMS 软件|CKS.DMS software]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Administration]]
