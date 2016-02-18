@@ -25,4 +25,4 @@ beas offers no warranty for BETA versions.
 (beas9.0-000-003-002)
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
