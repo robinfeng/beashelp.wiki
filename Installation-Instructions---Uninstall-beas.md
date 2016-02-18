@@ -33,4 +33,4 @@ to uninstall beas apply the following steps:
 The module Crystal Report can be removed through System / Software
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Installation Instructions]]
