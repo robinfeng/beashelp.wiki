@@ -11,4 +11,4 @@
 - [[Formpak|Inventory > Item master > Formpak]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Inventory]]
