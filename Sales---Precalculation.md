@@ -10,6 +10,7 @@
 - [[边际成本和全部成本|Sales > Precalculation > Marginal costs and full costs]]
 - [[显示和生产批量|Sales > Precalculation > Display and lot sizes]]
 - [[分配利润科目|Sales > Precalculation > Contribution margin accounting]]
+
 ---
 
 In this screen all previously saved calculations are displayed.
