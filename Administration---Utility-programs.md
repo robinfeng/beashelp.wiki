@@ -9,4 +9,4 @@
 - [[程序组管理|Administration > Utility programs > Program group administration]]
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Administration]]
