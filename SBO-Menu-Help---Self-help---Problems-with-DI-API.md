@@ -3,8 +3,8 @@
 
 For certain operations, especially for each kind of material entry or item change, the SAP Business One data API is required.
 Thus beas can get terminated for certain actions.
- 
-Functionality
+
+### 功能设计
 beas connects with the DI API in two different ways:
  
 beas - Standalone
@@ -16,13 +16,12 @@ If one does NOT log in as a SAP Business One user, a DI API logon can be perform
 SAP Business One - Environment
 beas connects using a reference that is provided by the SAP UI-API
  
- 
-Effects
+### 效果
 Problems with DI-API can have various effects, for example: issue material: API-Connect-Error ue_fert_tools...
 issue material: DI-API-Problem: You have not enough rights (...)
 Error calling external object function getbusiness object
- 
-Lacking authorizations
+
+### Lacking authorizations
 The user needs in beas the same rights as in SAP Business One. If the user has no right to copy items or to do material postings in SAP Business One, this is also not possible in beas, because functions of SAP Business One are used. Problems can arise in case of time receipts, when journal entries need to be created. The authorizations in SAP Business One are required. For additional information see alternative DI-API-connection, user administration
  
  
