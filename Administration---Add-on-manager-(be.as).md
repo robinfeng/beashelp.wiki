@@ -1,9 +1,9 @@
 ## Add-on 管理器(beas)
 ---
 
-- [[用户自定义适配器|Administration > Add on manager (be.as) > Customer-specific adaptation]]
-- [[Add-on 管理器Administration > Add on manager (be.as) > Add-on management]]
-- [[Formpak 软件|Administration > Add on manager (be.as) > Formpak software]]
+- [[用户自定义适配器|Administration > Add-on manager (be.as) > Customer-specific adaptation]]
+- [[Add-on 管理器Administration > Add-on manager (be.as) > Add-on management]]
+- [[Formpak 软件|Administration > Add-on manager (be.as) > Formpak software]]
 - [[CKS.DMS 软件|CKS.DMS software]]
 
 ---
