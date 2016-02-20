@@ -32,7 +32,7 @@
 - [[数据导入/导出|Administration > Data import/export]]
 - [[工具程序|Administration > Utility programs]]
 - [[许可证|Administration > License]]
-- [[Add-on 管理器(beas)|Administration > Add-on manager (be.as)]]
+- [[Add-on 管理器 (be.as)|Administration > Add-on manager (be.as)]]
 - [[事件|Administration > Events]]
 
 ### [[财务|Financials]]
