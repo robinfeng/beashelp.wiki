@@ -1,4 +1,4 @@
-## Add-on 管理器(beas)
+## Add-on 管理器 (be.as)
 ---
 
 - [[用户自定义适配器|Administration > Add-on manager (be.as) > Customer-specific adaptation]]
