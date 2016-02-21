@@ -1,47 +1,48 @@
 ## 新建数据库
 ---
 
-- [[硬件需求|Hardware requirements]]
-- [[beas 服务端安装|beas Server Installation]]
-- [[客户端安装|Client installation]]
-- [[SBO Add-on安装|Add-on installation]]
-- [[beas 安装|beas installation]]
-- [[卸载 beas|Uninstall beas]]
-- [[安装培训数据库|Installation of the training database]]
-- [[新建数据库|Creating a new database]]
-- [[安装 beas 更新|Installing a beas update]]
-- [[BETA 版本|BETA version]]
-- [[调整和设置|Adjustment and setup]]
+- [[硬件需求|Installation Instructions > Hardware requirements]]
+- [[beas 服务端安装|Installation Instructions > beas Server Installation]]
+- [[客户端安装|Installation Instructions > Client installation]]
+- [[SBO Add-on安装|Installation Instructions > Add-on installation]]
+- [[beas 安装|Installation Instructions > beas installation]]
+- [[卸载 beas|Installation Instructions > Uninstall beas]]
+- [[安装培训数据库|Installation Instructions > Installation of the training database]]
+- [[新建数据库|Installation Instructions > Creating a new database]]
+- [[安装 beas 更新|Installation Instructions > Installing a beas update]]
+- [[BETA 版本|Installation Instructions > BETA version]]
+- [[调整和设置|Installation Instructions > Adjustment and setup]]
 
 ---
 
-Creating a new database in SAP Business One:
+在 SAP Business One 新建数据库:
 newdatabase1
  
-Configure everything in Administration so that you can create a business partner and an item.
-Note: In data base name special characters (",+,',#,%,&,?,|,:) and numbers are not permitted.
+以管理员角色设置所有配置, 以便可以新建业务伙伴和物料.
+注意: 不允许数据库名称包含这些字符 (",+,',#,%,&,?,|,:) 和数字
  
-Important settings:
-Inventory valuation method:
+重要的设置:
+库存评估方式:
 newdatabase2
  
-Batch and warehouse settings
+批次和仓库管理设置
 newdatabase3
  
-Create a default item
+创建一个默认物料
 newdatabase4
  
 and the default store for this.
 newdatabase5
  
  
-The first time you are launching beas, beas asks you for your default language (the default is usually the Windows language).
+第一次执行 beas 时, beas 询问你的默认语言 (默认使用 Windows 当前语言).
+
+你指定基本设置后, 将自动创建所有自定义表和自动. 这需要一些时间, 并可能在屏幕上出现警告信息.
  
-All tables and UDFs are created after you have specified the basic settings. This can take a few minutes and various warnings will appear on-screen.
+安装完毕, 请激活许可证 (参见许可证章节).
  
-After this installation, the license must be activated (for more on this see also the chapter License).
- 
-Once you have installed the database, you need to set it up. The "Setup Wizard" under beas / Extras is available for this. For more information, please see under "Setup Wizard" in the Help.
+当数据库安装完毕, 可以到 beas / Extras 的 "Setup Wizard" 开始进行设置. 
+更多信息, 请参考帮助中的 设置向导.
  
 newdatabase6
  

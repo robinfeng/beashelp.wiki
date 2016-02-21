@@ -1,56 +1,56 @@
 ## 客户端安装
 ---
 
-- [[硬件需求|Hardware requirements]]
-- [[beas 服务端安装|beas Server Installation]]
-- [[客户端安装|Client installation]]
-- [[SBO Add-on安装|Add-on installation]]
-- [[beas 安装|beas installation]]
-- [[卸载 beas|Uninstall beas]]
-- [[安装培训数据库|Installation of the training database]]
-- [[新建数据库|Creating a new database]]
-- [[安装 beas 更新|Installing a beas update]]
-- [[BETA 版本|BETA version]]
-- [[调整和设置|Adjustment and setup]]
+- [[硬件需求|Installation instructions > Hardware requirements]]
+- [[beas 服务端安装|Installation instructions > beas Server Installation]]
+- [[客户端安装|Installation instructions > Client installation]]
+- [[SBO Add-on安装|Installation instructions > Add-on installation]]
+- [[beas 安装|Installation instructions > beas installation]]
+- [[卸载 beas|Installation instructions > Uninstall beas]]
+- [[安装培训数据库|Installation instructions > Installation of the training database]]
+- [[新建数据库|Installation instructions > Creating a new database]]
+- [[安装 beas 更新|Installation instructions > Installing a beas update]]
+- [[BETA 版本|Installation instructions > BETA version]]
+- [[调整和设置|Installation instructions > Adjustment and setup]]
 
 ---
 
-help-hinweisOnly has to be performed on initial installation
+help-hinweisOnly 第一次安装时必须执行的步骤
  
-The current DI API must be installed. If a SAP Business One 64-bit client is installed, the 32 bit Di-Api is nevertheless required.
+首先要安装正确的 DI API. 如果安装的是 SAP Business One 64 位客户端, 仍然需要安装 32 位 DI-API.
  
-Start the installer
-You can find the installation files at the following path:
+开始安装
+在以下路径找到安装文件:
 \\(servername)\b1_shr\clients\beas software\clientsetup.exe
  
  
-clientinstaller
+客户端安装
  
-Once you have launched clientupdate.exe or it has been launched automatically by the server installer, the connection to the server, the SAP Business One version, the DI API version and the report viewer version are all checked. If the connection to the server fails, please check the server, user and passwords.
-When the connection has been established successfully, click on "Start Update/Installation".
-If the report viewer is not yet installed on your client, this will be installed automatically also.
+当手工执行 clientupdate.exe 或在服务端安装后自动执行时, 链接的服务器, SAP Business One 版本, DI API 版本和 report viewer 版本都已经验证成功. 如果服务器链接失败, 请确认服务器名称, 用户和密码.
+当成功建立链接后, 点击 "Start Update/Installation".
+如果这台客户端没有安装 report viewer, 它会被自动安装.
  
-NOTE
-If you run into problems during the installation:
-- UAC (User Account Control Settings) switch to "never"
-- Logon as administrator
+**注意**
+如果安装时遇到问题:
+- 将 Windows 的 UAC (用户账号控制设置User Account Control Settings) 切换为 "never"
+- 以管理员账号登录
  
 linktraining
-See: Preparation before installation
+参见: 安装前准备
  
-Update
-Once a new beas version is available on the server, the update starts automatically the next time the client is launched.
-If the update fails, please check the settings on the client.
-You can find these in the beas login screen. Click on the "Option" button and check the entry and "Program Server"
+更新
+当服务器安装了新的 beas 版本, 客户端下次启动时会执行自动更新.
+如果更新失败, 请检查客户端的设置.
+在 beas 登录界面. 点击 "Option" 按钮检查 "Program Server" 及其它信息
  
-ODBC-Driver
-beas needs a ODBC-driver named "beas_sap", which is created automatically. It uses SQLSRV32.DLL. Native drivers such as SQLNCLI11.DLL are not completely supported and may lead to program errors.
+ODBC-驱动
+beas 需要一个 "beas_sap" ODBC 驱动, 它会被自动安装. 它使用 SQLSRV32.DLL. 它不兼容 Native 驱动 (SQLNCLI11.DLL).
  
-Terminal server
-If beas is installed on a terminal server, please make sure, the environment variable %temp% relates to a folder, which is not deleted at logoff.
+终端服务
+如果 beas 安装在终端服务器上, 请确认环境变量 %temp% 指向的文件夹未被删除或注销.
  
  
-See: [[beas 安装|beas installation]]
+See: [[beas 安装|Installation instructions > beas installation]]
 
 ---
 返回 [[上层|Installation Instructions]]

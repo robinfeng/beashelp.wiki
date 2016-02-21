@@ -2,25 +2,25 @@
 
 ---
 
-- [[硬件需求|Hardware requirements]]
-- [[beas 服务端安装|beas Server Installation]]
-- [[客户端安装|Client installation]]
-- [[SBO Add-on安装|Add-on installation]]
-- [[beas 安装|beas installation]]
-- [[卸载 beas|Uninstall beas]]
-- [[安装培训数据库|Installation of the training database]]
-- [[新建数据库|Creating a new database]]
-- [[安装 beas 更新|Installing a beas update]]
-- [[BETA 版本|BETA version]]
-- [[调整和设置|Adjustment and setup]]
+- [[硬件需求|Installation Instructions > Hardware requirements]]
+- [[beas 服务端安装|Installation Instructions > beas Server Installation]]
+- [[客户端安装|Installation Instructions > Client installation]]
+- [[SBO Add-on安装|Installation Instructions > Add-on installation]]
+- [[beas 安装|Installation Instructions > beas installation]]
+- [[卸载 beas|Installation Instructions > Uninstall beas]]
+- [[安装培训数据库|Installation Instructions > Installation of the training database]]
+- [[新建数据库|Installation Instructions > Creating a new database]]
+- [[安装 beas 更新|Installation Instructions > Installing a beas update]]
+- [[BETA 版本|Installation Instructions > BETA version]]
+- [[调整和设置|Installation Instructions > Adjustment and setup]]
 
 ---
 
-beas publishes BETA-Versions before releasing a new version.
-A BETA-versions has no restrictions. But at program start a note is issued that this is a BETA-Version.
+beas 在发布一个新版本前会发布 BETA 版本.
+一个 BETA 版本没有任何限制. 但是在程序启动时会提示这是一个 BETA 版本.
  
-The BETA-Version may be used only for tests and presentation purposes, not for productive use.
-beas offers no warranty for BETA versions.
+BETA 版本可用于测试和演示的目的, 不可用于生产环境.
+beas 不提供 BETA 版本的技术支持.
  
 (beas9.0-000-003-002)
 

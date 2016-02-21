@@ -1,34 +1,33 @@
 ## 安装说明
 ---
 
-- [[硬件需求|Hardware requirements]]
-- [[beas 服务端安装|beas Server Installation]]
-- [[客户端安装|Client installation]]
-- [[SBO Add-on安装|Add-on installation]]
-- [[beas 安装|beas installation]]
-- [[卸载 beas|Uninstall beas]]
-- [[安装培训数据库|Installation of the training database]]
-- [[新建数据库|Creating a new database]]
-- [[安装 beas 更新|Installing a beas update]]
-- [[BETA 版本|BETA version]]
-- [[调整和设置|Adjustment and setup]]
+- [[硬件需求|Installation instructions > Hardware requirements]]
+- [[beas 服务端安装|Installation instructions > beas Server Installation]]
+- [[客户端安装|Installation instructions > Client installation]]
+- [[SBO Add-on安装|Installation instructions > Add-on installation]]
+- [[beas 安装|Installation instructions > beas installation]]
+- [[卸载 beas|Installation instructions > Uninstall beas]]
+- [[安装培训数据库|Installation instructions > Installation of the training database]]
+- [[新建数据库|Installation instructions > Creating a new database]]
+- [[安装 beas 更新|Installation instructions > Installing a beas update]]
+- [[BETA 版本|Installation instructions > BETA version]]
+- [[调整和设置|Installation instructions > Adjustment and setup]]
 
 ---
 
-The installation instructions give you an overview of the installation of beas, license management, and database creation.
-There is no difference in the installation of the MSSQL and HANA version.
+本章节介绍 beas 的安装, 许可证管理和建立数据库.
+MSSQL 和 HANA 版本的安装完全一样.
  
+beas 全新安装步骤如下:
  
-For a new installation of beas please proceed as follows:
+1. 安装 SAP Business One 及分配许可证.
+2. 下载 cd server 安装包, 解压并执行 cd\setup.exe
+3. 下载相应的 beas 版本
+4. 解压 cdpatch,  执行 setup.exe
+5. 注册 SAP Business One Add-on (注意 32 位和 64 位版本的区别)
+6. 64 位客户端, 也需要安装 32 位的 DI-API
  
-1. The current version of  SAP Business One - needs to be installed and licensed.
-2. Download the cd server package, unzip it, execute cd\setup.exe
-3. Download desired beas version
-4. Unzip cdpatch,  execute setup.exe
-5. Register the AddOn in SAP Business One (the respective 32 Bit or 64 Bit version)
-6. For 64Bit Clients, the 32Bit Di-Api is required additionally
- 
-For each step you find detailed information in the respective chapters.
+之后章节详细介绍具体安装步骤.
  
 linktraining
  
