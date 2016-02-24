@@ -38,4 +38,4 @@ Inno Setup Copyright © 1997-2012 Jordan Russell. All rights reserved.
 XGANNT is a registered trademark of NETRONIC Software GmbH
 
 ---
-返回 [[主页|Home]]
+返回 [[上层|Introduction]]
