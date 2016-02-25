@@ -10,7 +10,8 @@
 - [[事件|Events]]
 
 ---
-There you can specify system setup and system parameters.
+
+本章介绍系统设置和系统参数.
 
 ---
 返回 [[主页|Home]]

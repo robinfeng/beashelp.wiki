@@ -12,7 +12,7 @@
 
 ---
 
-With this function the company or user can be changed without restart. The system allows managing different databases without closing SAP. beas is restarted.
+无需重新启动切换登录的公司和用户. 可以不用退出 SAP 管理不同的数据库. beas 被重启.
 
 ---
 

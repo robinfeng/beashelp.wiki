@@ -9,4 +9,8 @@
 - [[投诉|Administration > Setup > Complaint]]
 
 ---
+
+本章节是介绍 beas 的全局设置和默认参数.
+
+---
 返回 [[上层|Administration]]

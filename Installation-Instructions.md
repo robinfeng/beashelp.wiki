@@ -28,44 +28,17 @@ beas 全新安装步骤如下:
 6. 64 位客户端, 也需要安装 32 位的 DI-API
  
 之后章节详细介绍具体安装步骤.
- 
-linktraining
- 
- 
-Document / Video
-Date
-beas-Version
-Type
-Description
-  Training Unit 01 Installation & Support
-2009
-2009 - current
-document-powerpoint
-Install and license beas, Use the beas support portal
-Video on installation & Support
 
-2009 - current
-document-film
-Install and license beas, Find help and use the beas support portal
-  WEB Apps installation and troubleshooting
+|文档 / 视频|日期|beas 版本|类型|描述|
+|---|---|---|---|---|
+|[Training Unit 01 Installation & Support](https://beasgroupag.sharepoint.com/Documentation/_layouts/15/guestaccess.aspx?guestaccesstoken=Hy8CgZcjI5onk0GiwnVTz5KyvzPZbjX0f0Y%2f6hwYpw0%3d&docid=0a79d8e5acf9f491c8608f820a0376522)|2009|2009 - 至今|![document-powerpoint](http://portal.beascloud.com/docs/help/online_eng/document-powerpoint.png)|Install and license beas, Use the beas support portal|
+|[Video on installation & Support](https://beasgroupag.sharepoint.com/Documentation/_layouts/15/guestaccess.aspx?guestaccesstoken=9gKKk7LeAk6TVnaFMXwSpPLDYTZZPBt6YoWWCHm0XKU%3d&docid=0ce3d0a46feb24a16a9df0a20386a8142)| |2009 - 至今|![document-film](http://portal.beascloud.com/docs/help/online_eng/document-film.png)|Install and license beas, Find help and use the beas support portal|
+|[WEB Apps installation and troubleshooting](https://beasgroupag.sharepoint.com/Documentation/_layouts/15/guestaccess.aspx?guestaccesstoken=Fhb1yEKqHuUIq6e1tFwPGdITVzQx4%2bHLkghTK5WK6sM%3d&docid=0a1c312846631415a954e9329767557fb)| |至今|![document-powerpoint](http://portal.beascloud.com/docs/help/online_eng/document-powerpoint.png)|Install beas WEB-Apps with SAP B1 Integration Service, Apache Server, Basic setup of WEB Apps|
+|[WEB Apps installation](https://beasgroupag.sharepoint.com/Documentation/_layouts/15/guestaccess.aspx?guestaccesstoken=6rPG09eq0JTYWXlfxPEAyviyC5pRVlU4%2f%2bis5J0JEsk%3d&docid=0bbd5e5a692f142408c53919c1ecb7f40)| |至今|![document-film](http://portal.beascloud.com/docs/help/online_eng/document-film.png)|Install beas server with Apache or Tomcat, install WEB-Apps|
+|[Virtual Machine installation](https://beasgroupag.sharepoint.com/Documentation/_layouts/15/guestaccess.aspx?guestaccesstoken=BuNEyNvKrQfc0Qep01Pev%2fC6L1i33ZolNoxSGFEwo2U%3d&docid=07ee0053ce7654f3fbdc1b74b79776413)|2011|至今|![document-powerpoint](http://portal.beascloud.com/docs/help/online_eng/document-powerpoint.png)|How to install a virtual machine|
 
-current
-document-powerpoint
-Install beas WEB-Apps with SAP B1 Integration Service, Apache Server, Basic setup of WEB Apps
-  WEB Apps installation
 
-current
-document-film
-  Install beas server with Apache or Tomcat, install WEB-Apps
-  Virtual Machine installation
-2011
-current
-document-powerpoint
-  How to install a virtual machine
- 
- 
- 
-See: required licenses
+参见: [[beas 安装|Installation instructions > beas installation]]
 
 ---
 返回 [[主页|Home]]
