@@ -2,6 +2,12 @@
 
 ---
 
+- [[编辑功能|Administration > Utility programs > Program group administration > Program groups development > Edit functions]]
+- [[程序设计|Administration > Utility programs > Program group administration > Program groups development > Apps design]]
+- [[程序对象|Administration > Utility programs > Program group administration > Program groups development > Apps objects]]
+
+---
+
 A program group is a box containing single apps. An application may be for example the Terminal program, which makes available various functions.
  
 Further information See Program groups administration
