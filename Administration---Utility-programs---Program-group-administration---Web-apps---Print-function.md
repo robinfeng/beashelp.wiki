@@ -17,7 +17,7 @@ If beas starts in service mode, the configured printer needs to be available in 
 
 #### Setup
  
-1. Activate station management
++ Activate station management
  
 - Program group - Administration
 - Select Application "Terminal"
@@ -27,7 +27,7 @@ If beas starts in service mode, the configured printer needs to be available in 
 - Station name: Selection or manually
  Location: Mandatory or optionally
  
-2. Store reports in Apps
++ Store reports in Apps
  
 Apps support RTF documents and Crystal documents
 Due to performance reasons we recommend RTF documents
@@ -45,7 +45,7 @@ All variables displayed as place holders in RTF-tab are now available as Crystal
 Note:
 Not all apps have a print function. If under "RTF" nothing is displayed, the app needs to extended for printing.
  
-3. Location management / setup printer
++ Location management / setup printer
  
 - Station settings wizard
 - Create new station, connection type "WEB"
@@ -55,7 +55,7 @@ Not all apps have a print function. If under "RTF" nothing is displayed, the app
 - New location: enter designation, select printer, save
 - Station settings: select station
  
-4. Logon
++ Logon
  
 - Restart WEBAPP-service
 - Logon client. Depending on the option, the station ID, password and location is queried
