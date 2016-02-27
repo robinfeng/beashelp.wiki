@@ -2,6 +2,12 @@
 
 ---
 
+- [[授权组|Administration > Utility programs > Program group administration > Authorizations groups]]
+- [[程序管理|Administration > Utility programs > Program group administration > Apps administration]]
+- [[程序组开发|Administration > Utility programs > Program group administration > Program groups development]]
+- [[Web 用户|Administration > Utility programs > Program group administration > Web user]]
+- [[Web 程序|Administration > Utility programs > Program group administration > Web apps]]
+
 ---
 
 The mobile (Terminal) solution of beas is freely customizable. All features are managed as "apps", they can be called up via PC-Terminal or via WEB (any mobile device).
