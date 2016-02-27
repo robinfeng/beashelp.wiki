@@ -9,4 +9,36 @@
 
 ---
 
+What shall happen at an event, for example create a message.
+Setup : Administration - Events
+ 
+List
+Field
+Meaning
+ID
+Unique number for the activity
+Active
+Activity set to active?
+Event
+Id of the event, which is causing the activity
+Description
+Description of the activity
+ 
+Functions
+Field
+Meaning
+Edit
+Edit current activity
+New
+Create new activity
+Delete
+Delete activity
+Export
+Export all activity settings: these are copied to  %programdata%\beas\project\<customer directory\eventsetup.psr
+Import
+Import all activity settings
+Same directory as for export is used.
+ 
+---
+
 返回 [[主页|Home]]
