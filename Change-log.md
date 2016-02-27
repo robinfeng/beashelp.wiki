@@ -1,6 +1,7 @@
 ## 变更日志
 ---
-In change log all changes of master data and movement data are logged. This screen can be called up from various windows via right click - change log.
+
+所有主数据和单据的修改都被记录在变更日志. 可以在相关窗口点击 *右键 - 变更日志* 调用本窗口.
  
 All changes of master data and movement data are saved to one table, separated by types. Changes are saved on field level, that means, for every changed column a new entry will be generated.
 Changes, logged in SAP Business One are not logged in beas - change log. For example Item master data
