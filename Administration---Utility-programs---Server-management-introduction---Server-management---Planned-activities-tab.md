@@ -2,7 +2,7 @@
 
 ---
 
-- [[活动举例|Administration > Utility programs > Server management introduction > Server management > Planned activities tab > Examples of activities]]
+- [[活动示例|Administration > Utility programs > Server management introduction > Server management > Planned activities tab > Examples of activities]]
 - [[邮件页签|Administration > Utility programs > Server management introduction > Server management > Planned activities tab > E-mail tab]]
 - [[扩展页签|Administration > Utility programs > Server management introduction > Server management > Planned activities tab > Extended tab]]
 
