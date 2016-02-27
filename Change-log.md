@@ -3,10 +3,10 @@
 
 所有主数据和单据的修改都被记录在变更日志. 可以在相关窗口点击 *右键 - 变更日志* 调用本窗口.
  
-All changes of master data and movement data are saved to one table, separated by types. Changes are saved on field level, that means, for every changed column a new entry will be generated.
-Changes, logged in SAP Business One are not logged in beas - change log. For example Item master data
- 
-There is no automatic deletion of the entries, but you can use the Archive data function for manual remove.
+所有主数据和单据的修改都被保存在一个表中, 按类型区分. 变更日志记录到字段级别, 即每次修改一列都会产生一条变更记录.
+在 SAP Business One 中的修改不会记录在 beas 的变更日志. 例如物料主数据
+
+不会自动删除变更记录, 但是可以通过 [[归档数据|Administration > Utility programs > Database test > Archive data]]手工删除.
  
  
 Field
