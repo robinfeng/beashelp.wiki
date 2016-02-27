@@ -4,7 +4,7 @@
  
 |字段|描述|
 |---|---|
-|udf1 ... udf4|用户自定义字段 *Variable: poreq_udf1 ..4*}
+|udf1 ... udf4|用户自定义字段 <br> *Variable: poreq_udf1 ..4*}
 
 ---
 
