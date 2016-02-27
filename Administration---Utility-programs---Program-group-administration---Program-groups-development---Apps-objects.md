@@ -2,7 +2,7 @@
 
 ---
 
-Store objects to be called from the respective app. Click on an object to open the code editor.
+从相应的程序调用保存的对象. 点击一个对象打开代码编辑器.
 
 ---
 
