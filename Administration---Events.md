@@ -24,7 +24,8 @@ How can beas react:
  
 beas is supplied with a catalog of predefined events. This also suggests sensible interactions that simplify setup.
  
-What can be represented?
+### What can be represented?
+
 Here are a few examples:
 - A person changes something in the item master. Another person must be informed and s/he checks the changes.
 - Work order is printed: Message to the production manager, who has to release this for production.
@@ -39,7 +40,8 @@ Here are a few examples:
 An action can also generate another action, whereby a work flow can also be represented.
 Because everything can be freely defined in this area, all requirements can be represented.
  
-What can the system not do?
+### What can the system not do?
+
 SAP Business One offers a release approval procedure. All entries (e.g. the order) are saved as draft documents and must be released by another person. The draft document is saved as the correct order.
 This kind of release approval procedures are not possible here. Processes can be saved but "intermediate storage" of the entries and changes is not possible.
  
