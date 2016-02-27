@@ -4,7 +4,7 @@
 
 - [[Windows MAPI|Administration > System initialization > Report settings > Macros > Macro definition > Macro output > Email > Email client types > Windows MAPI]]
 - [[SAP 消息系统|Administration > System initialization > Report settings > Macros > Macro definition > Macro output > Email > Email client types > SAP messaging system]]
-- [[直接 SMTP||Administration > System initialization > Report settings > Macros > Macro definition > Macro output > Email > Email client types > Direct SMTP]]
+- [[直接 SMTP|Administration > System initialization > Report settings > Macros > Macro definition > Macro output > Email > Email client types > Direct SMTP]]
 
 ---
 
