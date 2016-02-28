@@ -18,10 +18,10 @@
 
 |名称|描述|
 |---|---|
-|手工收货|Relates to postings with the reference "Manual"<br>G/L account for material credit. Default: "Inventory offset - Increase account|
-|手工发货|Relates to postings with the reference "Manual"<br>G/L account for material debit. Default: Inventory offset - Decrease|
-|调整入库|Relates to postings with the reference "Correction"<br>G/L account for material receipt. Default: "Inventory offset - Increase account|
-|调整出库|Relates to postings with the reference "Correction"<br>G/L account for material issue. Default: "Inventory offset - Decrease|
+|手工收货|过账类别为 "手工"<br>物料贷方科目. 默认: "Inventory offset - Increase account|
+|手工发货|过账类别为 "手工"<br>物料贷方科目. 默认: Inventory offset - Decrease|
+|调整入库|过账类别为 "调整"<br>物料贷方科目. 默认: "Inventory offset - Increase account|
+|调整出库|过账类别为 "调整"<br>物料贷方科目. 默认: "Inventory offset - Decrease|
 
 参见
 Manual entries
