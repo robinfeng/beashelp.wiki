@@ -2,24 +2,16 @@
 
 ---
 
-Name
-Description
-Customer complaints counter
-Current counter status for customer complaints
-Supplier complaints counter
-Current counter status for supplier complaints
-Internal complaints counter
-Current counter status for internal complaints
-Use RTF fields
-Enable this to allow input (remarks) in RTF format (uses internal editor) If a RTF-text has been deposited already, it is switched automatically to RTF-editing, even of the RTF option is disabled.
-Name UDF 1
-User-defined field
-Name UDF 2
-User-defined field
-Name UDF 3
-User-defined field
-Name UDF 4
-User-defined field
+|名称|描述|
+|---|---|
+|客户投诉计数器|当前客户投诉的计数器状态|
+|供应商投诉计数器|当前供应商投诉的计数器状态|
+|内部投诉计数器|当前内部投诉的计数器状态|
+|使用 RTF 字段|启用此开关, 允许在 RTF 内部编辑器输入备注. 如果已经保存了 RTF 文本, 会自动切换为 RTF 编辑器, 即使此选项已禁用.|
+|UDF 1 的名称|用户自定义字段|
+|UDF 2 的名称|用户自定义字段|
+|UDF 3 的名称|用户自定义字段|
+|UDF 4 的名称|用户自定义字段|
 
 ---
 
