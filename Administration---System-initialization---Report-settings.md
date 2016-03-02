@@ -6,6 +6,7 @@
 - [[所有者报表|Administration > System initialization > Report settings > Own reports]]
 - [[文本组件|Administration > System initialization > Report settings > Text components]]
 - [[翻译(报表)|Administration > System initialization > Report settings > Translation (Report)]]
+- [[语言(SAP)|Administration > System initialization > Report settings > Languages (SAP)]]
 - [[过滤器|Administration > System initialization > Report settings > Filter]]
 - [[宏|Administration > System initialization > Report settings > Macros]]
 - [[API|Administration > System initialization > Report settings > APIs]]
