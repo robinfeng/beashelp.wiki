@@ -9,10 +9,6 @@
 ---
 
 详见下文
- 
-User administration
-Languages
-Translation
 
 ---
 
