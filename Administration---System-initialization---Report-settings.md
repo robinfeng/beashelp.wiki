@@ -4,7 +4,7 @@
 
 - [[标准报表|Administration > System initialization > Report settings > Standard reports]]
 - [[所有者报表|Administration > System initialization > Report settings > Own reports]]
-- [[文包组件|Administration > System initialization > Report settings > Text components]]
+- [[文本组件|Administration > System initialization > Report settings > Text components]]
 - [[翻译(报表)|Administration > System initialization > Report settings > Translation (Report)]]
 - [[过滤器|Administration > System initialization > Report settings > Filter]]
 - [[宏|Administration > System initialization > Report settings > Macros]]
