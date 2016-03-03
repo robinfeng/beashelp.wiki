@@ -1,4 +1,5 @@
 ## 服务
+
 ---
 
 beas 提供一个扩展的消息系统. 考虑以下设置:
@@ -7,13 +8,13 @@ beas 提供一个扩展的消息系统. 考虑以下设置:
 
 |选项|说明|
 |---|---|
-|Alert for activities scheduled for today|no support|
-|Display inbox for new messages|If active, the beas - message system is opened, if a message comes in <br> See messages|
+|发送当日计划的活动警报|不支持|
+|当有新消息时显示收件箱|若激活, 若收到一个消息, beas 消息窗口会自动打开 <br> 参见 messages|
 
 |选项|说明|
 |---|---|
-|Update messages (minutes)|interval is considered by beas - message system <br>See messages|
-|Time to lock the screen (Minutes)|only supported within  SAP Business One - environment. If beas is started without SAP Business One this option is ignored. Workaround: use Windows screen saver|
+|消息更新周期 (分)|beas 消息窗口打开的间隔 <br>参见 messages|
+|屏幕锁定时间 (分)|仅在 SAP Business One 环境中生效. 若以 beas 独立客户端启动, 此选项会被忽略.<br>替代方案: 使用 Windows 定时屏保|
 
 ---
 返回 [[主页|Home]]
