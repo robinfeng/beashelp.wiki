@@ -13,7 +13,7 @@
 
 |名称|说明|
 |---|---|
-|质量控制|Releases the management of inspection plans for goods receipt and production|
+|质量控制|使用采购收货和生产的质量检验管理|
 |Business performance|Activates complete Business performance|
 |奖金|Allows the calculation of premiums with the help of indicators.|
 |专家模式|Activates options requiring advanced beas knowledge. Enable only after consultation with beas support. see Expert mode|
