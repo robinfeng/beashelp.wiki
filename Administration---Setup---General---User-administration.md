@@ -2,6 +2,13 @@
 
 ---
 
+- [[替代 DI-API 链接|Administration > Setup > General > User administration > Alternative DI-API connection]]
+- [[beas 用户邮件设置|Administration > Setup > General > User administration > beas user email setup]]
+- [[beas 用户|Administration > Setup > General > User administration > beas user]]
+- [[权限管理|Administration > Setup > General > User administration > Rights management]]
+
+---
+
 User administration
   alternative DI-API-connection
   Extended E-Mail Setup , User
