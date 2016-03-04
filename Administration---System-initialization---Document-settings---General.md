@@ -3,10 +3,10 @@
 
 |项目|说明|
 |---|---|
-|Reaction to inflow/outflow of stock outside the defined area|Supported. Note:<br>beas works using SAP Business One - Standard-Transactions, negative effect is possible: for example if a minimum stock is defined and you try to correct the inventory to 0 during stocktaking, the process may be blocked due to this setting.|
-|Block negative inventory|Supported, because beas works with SAP Business One - Standard-Transactions.<br>Note: beas requires correct inventory. Many functions like order recommendation, bin location management, batch administration, reservation system etc. can only work correctly if there is no negative stock. That why negative inventory needs to be blocked.|
-|Use warehouse address|支持|
-|Inventory control by warehouse|支持|
+|对定义的范围之外的发货/收货库存作出反应|支持. 说明:<br>beas 使用 SAP Business One 标准交易处理, 可能有负数交易: 例如, 如果定义了一个最低库存, 而你在盘点时将其调整为 0, 此操作可能被该设置阻止.|
+|负库存冻结依据|支持, 因为 beas 使用 SAP Business One 标准交易处理.<br>说明: beas 需要正确的库存. 许多功能, 例如订单建议, 库位管理, 批次管理, 预留系统等. 没有负库存才可以正常工作. 那就是为何要禁用负库存.|
+|使用仓库地址|支持|
+|按仓库管理库存|支持|
 
 ---
 返回 [[主页|Home]]

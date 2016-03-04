@@ -3,23 +3,19 @@
 
 设置说明
 
-### Serial numbers and batches
-method of administration
-Only the option "at each posting" is supported.
-Important:
-If selecting "only at issue", many beas - modules may not be working correctly, as bin location management, reservation system etc.
-unique serial numbers per
-Only "serial number" supported.
-Important:
-If selecting something else, many beas - modules may not be working correctly, as bin location management, reservation system etc.
-Display inactive items in ... reports
-Setting affects beas - Item report and Item structure not not on other selection lists. beas9.1-004-055-000
+### 序列号和批次
+
+|||
+|---|---|
+|管理方法|仅支持 "用于每笔交易".<br>重要:<br>若选择 "仅用于发货", 许多 beas 模块可能无法正常工作, 例如库位管理, 预留系统等.|
+|唯一序列号按|仅支持 "序列号".<br>重要:<br>若选择其它选项, 许多 beas 模块可能无法正常工作, 例如库位管理, 预留系统等.|
+|显示未激活的物料, 位于:|此设置影响 beas - 物料报告和物料结构, 但不包含其它的选择列表. beas9.1-004-055-000|
  
-### Default item values
+### 默认物料值
  
-If an item is created in SAP Business One, the settings are supported. If an item is created in beas, in general a copy of an item is created. Template items can be used as default.
+若在 SAP Business One 中创建物料, 此设置有效. 若在 beas 中创建物料, 通常是通过复制物料创建. 默认使用模版物料的值.
  
-See
+参见
 Configuration wizard - master data - item
 Generate items
 Create new

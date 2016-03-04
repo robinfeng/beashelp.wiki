@@ -5,8 +5,8 @@
 
 |项目|说明|
 |---|---|
-|字体|Selected fonts are supported. <br> Only <br>Only scripts "from left to write" are supported. 不支持镜像屏幕.|
-|字体大小|Changing fonts does not only change the font size. Also the width of screens is adapted.<br>beas renders the screens with fix augmentation factors. If an other font size than default is selected, rounding differences may occur what looks like dead pixels. For example, table frames may be incorrectly drawn.|
+|字体|支持所选的字体. <br> 注意: <br>仅支持 "从左至右" 的字体. 不支持镜像屏幕.|
+|字体大小|不只改变字体大小. 屏幕的宽度也一起调整.<br>beas 使屏幕增加固定像素. 若选择的不是默认字体大小, 可能发生舍入差异, 造成像素盲区. 例如, 表格界面可能画得不一致.|
 |背景|不支持|
 |图片预览|不支持|
 
