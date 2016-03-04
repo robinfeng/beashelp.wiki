@@ -2,6 +2,10 @@
 
 ---
 
+- [[工序交叉参考|Administration > Setup > Production > Operation catalog > Operations cross reference]]
+
+---
+
 beas allows you to record standard operations that you can insert via the master number as items in any routing. The information items stored there are suggestions. In the info list "Operations", the fields "Number" and "Matchcode" are search keys.
  
 In this list all operations with description and the assigned resource are displayed. Templates, UDF and format settings are supported. In resource field master data can be accessed directly by the orange arrows.
