@@ -4,7 +4,7 @@
 
 - [[项目模版|Administration > Setup > Project > Project template]]
 - [[任务目录|Administration > Setup > Project > Task catalog]]
-- [[项目成本元素|Administration > Setup > Project > Project cost elements]]
+- [[项目成本要素|Administration > Setup > Project > Project cost elements]]
 
 ---
 
