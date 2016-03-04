@@ -9,24 +9,16 @@
 
 ---
 
-View
-Name
-Description
-Design
-choose between SAP Signature Design ( for SAP Business One 8.8) and beas conventional view
-Menu
-choose menu structure:
-beas2009: all beas functions centralized under the main menu item beas, clearly separated from all  SAP Business Onefunctions. It can be extended by customizations. see Add ons
-Default: integrated menu, all beas-functions sorted below the under main menu item of  SAP Business One
-Expert: the most important functions (closeable) on the first menu level between the main menu items of  SAP Business One
-Time format
-24 or 12 hours (am/pm)
-Date format
-choose between different formats (dd/mm/yy ; dd;Month/yyyy) etc.
-Date separator
-select the separator (default: / )
-Times - decimal places
-The number of decimal places in times (e.g. 3.34 hrs.) cannot be configured in SAP. The setting is not available here for this reason. It is not necessary to restart beas if any changes are made.
+### 显示
+
+|名称|描述|
+|---|---|
+|设计|选择 SAP 设计 ( SAP Business One 8.8) 和 beas 传统视图|
+|菜单|选择菜单结构:<br>**beas2009**: 所有 beas 功能全部集中在 beas 主菜单下, 与 SAP Business One 功能区分开. 可以自定义扩展. 参见 Add ons<br>**默认**: 集成菜单, 所有 beas 功能集成在 SAP Business One 菜单下<br>**专家**: 在 SAP Business One 主菜单下, 最重要的功能在第一级菜单|
+|时间格式|24 或 12 小时 (am/pm)|
+|日期格式|选择不同的格式 (dd/mm/yy ; dd;Month/yyyy) 等.|
+|日期分隔符|选择分隔符 (默认: / )|
+|时间小数位数|设置时间的小数位数 (例如 3.34 小时.) 不可在 SAP 中设置并使用. 修改后, 无需重启 beas.|
 
 ---
 返回 [[主页|Home]]
