@@ -9,10 +9,11 @@
 
 ---
 
-### Modules that can be activated
+### 可被激活的模块
+
 |名称|说明|
 |---|---|
-|Quality control|Releases the management of inspection plans for goods receipt and production|
+|质量控制|Releases the management of inspection plans for goods receipt and production|
 |Business performance|Activates complete Business performance|
 |Premiums|Allows the calculation of premiums with the help of indicators.|
 |Expert mode|Activates options requiring advanced beas knowledge. Enable only after consultation with beas support. see Expert mode|
