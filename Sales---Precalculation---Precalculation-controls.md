@@ -2,7 +2,7 @@
 
 ---
 
-- [[前期计算功能|
+- [[前期计算功能|Sales > Precalculation > Precalculation controls > Precalculation functions]]
 
 ---
 
