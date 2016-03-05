@@ -6,7 +6,7 @@
 - [[前期计算物料|Sales > Precalculation > Pre-calculation material]]
 - [[前期计算扩展视图|Sales > Precalculation > Pre-calculation extended view]]
 - [[访问|Sales > Precalculation > Access]]
-- [[四舍五入|Sales > Precalculation > Rounding, number of decimal places]]
+- [[舍入, 小数位数|Sales > Precalculation > Rounding, number of decimal places]]
 - [[边际成本和全部成本|Sales > Precalculation > Marginal costs and full costs]]
 - [[显示和生产批量|Sales > Precalculation > Display and lot sizes]]
 - [[分配利润科目|Sales > Precalculation > Contribution margin accounting]]
