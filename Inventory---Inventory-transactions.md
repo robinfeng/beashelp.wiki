@@ -9,4 +9,10 @@
 - [[预留清单|Inventory > Inventory transactions > Reservation list]]
 
 ---
+
+All kinds of inventory transactions are to be found here: manual receipt, manual issue, manual transfer.
+Also you find here the transfer of batches  and the batch-pre-calculation
+
+---
+
 返回 [[上层|Inventory]]
