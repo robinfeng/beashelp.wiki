@@ -2,7 +2,7 @@
 
 ---
 
-- [[外部工序|Inventory > Routing > Edit routing > Routing positions > Edit routing positions > External operation]]
+- [[委外工序|Inventory > Routing > Edit routing > Routing positions > Edit routing positions > External operation]]
 - [[常规|Inventory > Routing > Edit routing > Routing positions > Edit routing positions > General]]
 - [[扩展|Inventory > Routing > Edit routing > Routing positions > Edit routing positions > Extended]]
 - [[工具|Inventory > Routing > Edit routing > Routing positions > Edit routing positions > Tool]]
