@@ -37,6 +37,15 @@ Function
 Import
 hmtoggle_plus1	Import BOM from text file
  
+Click to select a text file in following format: Item (Tab) Quantity (linefeed) Item (Tab) Quantity
+(Tab) = Ascii-character "9" (linefeed) = Ascii-character 13 and 10
+ 
+Note: BOM items are inserted to the current position. If the cursor is on an assembly, the BOM is inserted to that assembly. If the cursor is on a BOM item, imported items are inserted before that position.
+ 
+After import, the complete calculation BOM is renumbered and prices are read in again according to the set up pricing.
+ 
+If an assembly is stored in the import file, the assembly is broken down during import. If an item was not created before it is imported nevertheless.
+ 
 ---
 
 返回 [[主页|Home]]
