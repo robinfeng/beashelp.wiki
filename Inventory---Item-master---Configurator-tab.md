@@ -3,6 +3,10 @@
 ---
 
 - [[编辑配置器|Inventory > Item master > Configurator tab > Edit configurator]]
+- [[导出|Inventory > Item master > Configurator tab > Output]]
+- [[导入|Inventory > Item master > Configurator tab > Input]]
+- [[价格|Inventory > Item master > Configurator tab > Price]]
+- [[可见规则|Inventory > Item master > Configurator tab > Visible rule]]
 
 ---
 
