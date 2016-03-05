@@ -12,7 +12,8 @@
 - [[计算|Inventory > Item master > Master data tab > Calculation]]
 - [[属性|Inventory > Item master > Master data tab > Characteristics]]
 - [[备注|Inventory > Item master > Master data tab > Remarks]]
-- [[变量|Inventory > Item master > Master data tab > Parameter]]
+- [[参数|Inventory > Item master > Master data tab > Parameter]]
+- [[变量|Inventory > Item master > Master data tab > Variant]]
 - [[单位|Inventory > Item master > Master data tab > Units of measure]]
 - [[被使用于报表|Inventory > Item master > Master data tab > Report "used in"]]
 - [[I-版本|Inventory > Item master > Master data tab > I-Version]]
@@ -171,4 +172,3 @@ User rights
 ---
 
 返回 [[主页|Home]]
-
