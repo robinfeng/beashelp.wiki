@@ -5,4 +5,9 @@
 - [[批号|Inventory > Item management > Batches]]
 
 ---
+
+管理批次和序列号
+
+---
+
 返回 [[上层|Inventory]]
