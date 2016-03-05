@@ -2,7 +2,7 @@
 
 ---
 
-- [[编辑 I-版本|Inventory > Item master > Master data tab > I-Version]]
+- [[编辑 I-版本|Inventory > Item master > Master data tab > Edit I-Version]]
 
 ---
 
