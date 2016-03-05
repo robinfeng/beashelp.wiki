@@ -3,7 +3,7 @@
 ---
 
 - [[编辑盘点清册|Inventory > Inventory transactions > Inventory (stocktaking) > Initial stock, stock tracing and booking > Edit stocktaking]]
-- [[管理盘点清册||Inventory > Inventory transactions > Inventory (stocktaking) > Initial stock, stock tracing and booking > Manage stocktaking]]
+- [[管理盘点清册|Inventory > Inventory transactions > Inventory (stocktaking) > Initial stock, stock tracing and booking > Manage stocktaking]]
 
 ---
 
