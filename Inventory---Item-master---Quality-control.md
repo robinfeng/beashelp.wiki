@@ -2,6 +2,10 @@
 
 ---
 
+- [[物料质检计划链接|Inventory > Item master > Quality control > QC item-inspection plan linkage]]
+
+---
+
 Navigation: Inventory > Item master:
 Quality control
 No contents entries on this page 
