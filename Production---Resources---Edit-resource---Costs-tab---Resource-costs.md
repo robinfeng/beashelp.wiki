@@ -4,7 +4,7 @@
 
 - [[单独工资成本|Production > Resources > Edit resource > Costs tab > Resource costs > Separate wage costs]]
 - [[单独设置成本|Production > Resources > Edit resource > Costs tab > Resource costs > Separate setup costs]]
-- [[时间类型原则||Production > Resources > Edit resource > Costs tab > Resource costs > Concept time types]]
+- [[时间类型原则|Production > Resources > Edit resource > Costs tab > Resource costs > Concept time types]]
 
 ---
 
