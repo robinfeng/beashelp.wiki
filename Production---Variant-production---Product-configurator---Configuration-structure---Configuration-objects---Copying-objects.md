@@ -2,7 +2,7 @@
 
 ---
 
-- [[按配置复制|Production > Variant production > Product configurator > Configuration structure > Configuration objects > Copying objects > Copying within the configuration structure]]
+- [[按配置结构复制|Production > Variant production > Product configurator > Configuration structure > Configuration objects > Copying objects > Copying within the configuration structure]]
 - [[复制其它物料对象|Production > Variant production > Product configurator > Configuration structure > Configuration objects > Copying objects > Copy objects of other items]]
 - [[对象导出和导入|Production > Variant production > Product configurator > Configuration structure > Configuration objects > Copying objects > Exporting and importing objects]]
 
