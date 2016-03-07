@@ -7,25 +7,27 @@
 
 ---
 
-In beas, all processes start from the item. The properties of an item determine its use.
+在 beas 中, 所有的流程都从物料开始. 物料的属性确定它的用法.
  
-Associated with the item are its properties: purchasing and sales data, production data, inventory, planned operations.
-Assemblies, configurations and routings can be assigned. The item master (Inventory - Item master data - Extended) gives a complete overview of the current item.
+以下属性代表物料间的关系: 采购数据、销售数据, 生产数据, 库存信息, 计划数据.
+
+装配件, 可定义 BOM 和工艺. 物料主数据 (Inventory - Item master data - Extended) 可查看该物料的全部属性.
  
-linktraining
+![信息](http://portal.beascloud.com/docs/help/online_eng/linktraining.jpg)
+
+[Training unit 06 item](https://beasgroupag.sharepoint.com/Documentation/_layouts/15/guestaccess.aspx?guestaccesstoken=vKQEGumUV06H2l%2fmQXjNbLZxqxNhz8hMx4TAKFIB734%3d&docid=02f58eb80ceea44bb8a2e7b04f8e35d49)
  
-Training unit 06 item
+主题:
  
-Topics:
- 
-•	Create item
-•	Create BOM
-•	Create routing
+* 创建物料
+* 创建 BOM
+* 创建工艺
  
  
-See Item master
+参见
+Item
+master
 Item structure
- 
- 
+
 ---
 返回 [[上层|Inventory > Item report]]

@@ -10,12 +10,12 @@
 
 ---
 
-The item list is a selection list showing all available item entries. The format of this list can be customized with templates.
+物料列表可选择所有可用的物料记录. 列表格式可通过 [[模版|Introduction > beas user interface > Window control > Window settings > Templates]] 自定义.
  
-In the entry field you can search for: item number, designation, external designation, drawing number, match code.
-Double click on an entry to open Item Master Data
+在搜索框可以输入: 物料编号, 物料名称, 外文名称, 图号, 匹配码.
+双击一条记录可打开[[物料主数据|Inventory > Item master > Master data tab]]
  
-see
+参见
 Inventory History
 Item Cross Reference
 Data record selection
