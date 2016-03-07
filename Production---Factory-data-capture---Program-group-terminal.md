@@ -2,7 +2,7 @@
 ---
 
 - [[程序基本设置|Production > Factory data capture > Program group terminal > Apps basic settings]]
-- [[终端程序|Production > Factory data capture > Program group terminal > Terminal apps]]
+- [[终端程序常规|Production > Factory data capture > Program group terminal > Terminal apps]]
 - [[考勤程序|Production > Factory data capture > Program group terminal > Attendance apps]]
 - [[生产程序|Production > Factory data capture > Program group terminal > Fertigungs apps]]
 - [[物料程序|Production > Factory data capture > Program group terminal > Materialverwaltungs apps]]
