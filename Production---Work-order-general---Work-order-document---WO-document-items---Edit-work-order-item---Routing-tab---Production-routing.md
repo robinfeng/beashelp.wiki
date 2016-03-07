@@ -2,7 +2,7 @@
 
 ---
 
-- [[扩展工序|Production > Work order general > Work order document > WO document items > Edit work order item > Routing tab > Production routing > External operation_opsequ]]
+- [[委外工序|Production > Work order general > Work order document > WO document items > Edit work order item > Routing tab > Production routing > External operation_opsequ]]
 - [[常规工序|Production > Work order general > Work order document > WO document items > Edit work order item > Routing tab > Production routing > General_opsequ]] 
 - [[成本工序|Production > Work order general > Work order document > WO document items > Edit work order item > Routing tab > Production routing > Costs_opsequ]]
 - [[排程工序|Production > Work order general > Work order document > WO document items > Edit work order item > Routing tab > Production routing > Scheduling_opsequ]]
