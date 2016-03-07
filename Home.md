@@ -1,4 +1,8 @@
+![beaslogo](http://blog.beas-support.com/beas-logo.png)
+
 ## Welcome to the beashelp wiki!
+
+---
 
 原文链接: [http://portal.beascloud.com/docs/help/online_eng/](http://portal.beascloud.com/docs/help/online_eng/)
  
@@ -133,6 +137,3 @@
 - [[定价|Concepts > Pricing]]
 - [[终端程序|Concepts > Terminal application]]
 - [[任务|Concepts > Tasks]]
-
----
-![beaslogo](http://blog.beas-support.com/beas-logo.png)
