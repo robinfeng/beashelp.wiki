@@ -131,6 +131,7 @@
 - [[产品成本分析|Concepts > Post-calculation]]
 - [[资源|Concepts > Resources]]
 - [[费用成本|Concepts > Overhead costs]]
+- [[预留系统|Concepts > Reservation system]]
 - [[损耗/报废|Concepts > Scrap/Cut-off]]
 - [[倒冲|Concepts > Backflushing]]
 - [[排程|Concepts > Scheduling]]
