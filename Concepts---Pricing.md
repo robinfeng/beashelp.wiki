@@ -7,4 +7,5 @@
 - [[生产成本计算和科目|Concepts > Pricing > Production valuation and accounts]]
 
 ---
-返回 [[上层|Concepts]]
+
+本章讨论不同的评估方法。
