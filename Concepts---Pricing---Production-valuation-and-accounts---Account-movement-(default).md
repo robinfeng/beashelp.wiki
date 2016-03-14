@@ -2,6 +2,10 @@
 
 ---
 
+- [[物料和生产费用|Concepts > Pricing > Production valuation and accounts > Account movement (default) > Material and production overheads]]
+
+---
+
 The documentation describes the behavior when continuous stock is activated.
  
 Basic setting: material is posted to the WIP account on issue from the material account. If the assembly is received, it is posted from the WIP account to the stock account of the assembly.
