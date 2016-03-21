@@ -8,35 +8,29 @@ User administration
   beas user
   Rights management
  
-User in SAP Business One - Connection to DI-API
-Accessible via Definition - General - Users - Connection to DI-API
+在 SAP Business One 中的用户 - Connection to DI-API
+可以通过 *Definition - General - Users - Connection to DI-API* 访问
 
-help-achtungNote: please use this workaround only if you really understood the function.
-From SAP Business One 9.1 version the alternative DI-API connection is no more required.
+**注意**: 请在你真正理解此功能的前提下, 使用此替代解决方案.
+从 SAP Business One 9.1 版本后, 不再需要 DI-API connection 功能.
  
-See Required SAP-Rights
+参考 Required SAP-Rights
  
-hmtoggle_plus1	Setup alternative DI-API Connection
-Field
-Meaning
-User
-User name of a SAP Business One-Administrators or a user with full SAP Business One-rights
-Password
+* 设置 替代 DI-API Connection
 
-Password of the SAP Business One-Administrator
-
-User-Password
-Password of the user who wants to logon to beas without SAP Business One
+|Field|含义|
+|---|---|
+|用户|SAP Business One 管理员或一个有所有权限的用户|
+|密码|SAP Business One 管理员密码|
+|用户密码|登录 beas 标准客户端的用户密码|
  
 In beas – user administration behind a SAP Business One-User a second user for a separate connection to DI-API can be set up. This makes only sense in case this user is different from SAP Business One-user.
+
+* 该任务的目的是什么?
+*例如*: A 用户执行工时反馈. 此时, beas 创建日记账分录. 所以, A 用户需要访问财务科目权限. 此问题将在 SAP Business One 9.1 解决.
  
- 
-What is the purpose of this assignment?
-Example: User A is to report order times. At this, beas performs journal entries. Thus, the user A needs access to the financial accounting. This problem will be solved with SAP Business One 9.1.
- 
- 
-Possibilities:
-1.	Use form settings to control authorizations - see required SAP-Right. We recommend this way.
+* 可能性:
+1.	使用表格设置控制权限 - 参考 required SAP-Right. 推荐这种方法.
  
 2.	Use Terminal or WEB-APPS: The user logs on as “Terminal” user (which is a phantom user, who may not be created, but has special license rights)
  
